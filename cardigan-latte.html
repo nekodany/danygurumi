@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cardigan Latte | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produto.css">
+
+    <script src="script.js" defer></script>
+    <script src="cardigan-latte.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <!-- PRODUTO: GALERIA + INFORMAÇÕES -->
+        <section class="produto-individual">
+
+            <!-- GALERIA -->
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/cardigan-latte-offwhite.jpg"
+                        alt="Cardigan Latte na cor Off White"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-offwhite.jpg', this)">
+                        <img src="imagens/cardigan-latte-offwhite.jpg" alt="Cardigan Latte Off White">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-seiva.jpg', this)">
+                        <img src="imagens/cardigan-latte-seiva.jpg" alt="Cardigan Latte Seiva">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-bola-de-gude.jpg', this)">
+                        <img src="imagens/cardigan-bola-de-gude.jpg" alt="Cardigan Latte Bola de Gude">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-menta.jpg', this)">
+                        <img src="imagens/cardigan-latte-menta.jpg" alt="Cardigan Latte Menta">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-zebra.jpg', this)">
+                        <img src="imagens/cardigan-latte-zebra.jpg" alt="Cardigan Latte Zebra">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-poa.jpg', this)">
+                        <img src="imagens/cardigan-latte-poa.jpg" alt="Cardigan Latte Poá">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-merlot.jpg', this)">
+                        <img src="imagens/cardigan-latte-merlot.jpg" alt="Cardigan Latte Merlot">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/cardigan-latte-patativa.jpg', this)">
+                        <img src="imagens/cardigan-latte-patativa.jpg" alt="Cardigan Latte Patativa">
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">
+                    MODA • CROCHÊ
+                </span>
+
+                <h1>Cardigan Latte</h1>
+
+                <p class="descricao-produto">
+                    Um cardigan delicado, aconchegante e cheio de charme,
+                    confeccionado artesanalmente em crochê.
+                    Com um caimento confortável e cores especiais,
+                    é uma peça versátil para acompanhar diferentes looks!
+                </p>
+
+                <p class="preco-individual" id="precoProduto">
+                    R$ 310,00
+                </p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> Fio Vênus — Círculo</p>
+                    <p><strong>Tamanho:</strong> Único</p>
+                    <p><strong>Largura:</strong> 60 cm</p>
+                    <p><strong>Comprimento do corpo:</strong> 58 cm</p>
+                    <p><strong>Comprimento da manga:</strong> 42 cm (da cava ao punho)</p>
+                    <p><strong>Largura da manga:</strong> 20 cm</p>
+                    <p><strong>Produção:</strong> Artesanal, feito à mão</p>
+                </div>
+
+                <!-- ESCOLHA DA COR -->
+                <div class="opcao-produto">
+                    <strong>Escolha sua cor</strong>
+
+                    <div class="opcoes-buque">
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="8176 - Off White FL" checked>
+                            8176 - Off White FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="8524 - Seiva FL">
+                            8524 - Seiva FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="8527 - Bola de Gude FL">
+                            8527 - Bola de Gude FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="8758 - Menta FL">
+                            8758 - Menta FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="9016 - Zebra FL">
+                            9016 - Zebra FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="9242 - Poá FL">
+                            9242 - Poá FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="9520 - Merlot FL">
+                            9520 - Merlot FL
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corCardiganLatte" value="9792 - Patativa FL">
+                            9792 - Patativa FL
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="aviso-artesanal">
+                    ✨ Produto artesanal, feito com carinho especialmente para você!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- OPÇÕES DE PRESENTE -->
+        <section class="opcao-produto opcoes-presente">
+
+            <strong>🎁 Deseja que seu pedido seja para presente?</strong>
+
+            <div class="escolha-presente">
+
+                <label>
+                    <input type="radio" name="presente" value="nao" checked>
+                    Não, é para mim
+                </label>
+
+                <label>
+                    <input type="radio" name="presente" value="sim">
+                    Sim, é para presente (+ R$ 5,00)
+                </label>
+
+            </div>
+
+            <div id="detalhesPresente" hidden>
+
+                <p><strong>🎀 A embalagem será para:</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menino">
+                        Menino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menina">
+                        Menina
+                    </label>
+
+                </div>
+
+                <p><strong>💌 Deseja incluir uma cartinha?</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="cartinha" value="nao" checked>
+                        Não
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cartinha" value="sim">
+                        Sim
+                    </label>
+
+                </div>
+
+                <div id="campoCartinha" hidden>
+                    <textarea
+                        id="mensagemCartinha"
+                        placeholder="Escreva aqui a mensagem que deseja colocar na cartinha..."
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR AO CARRINHO -->
+        <button
+            type="button"
+            id="adicionar-produto"
+            class="botao-adicionar-produto"
+        >
+            Adicionar ao carrinho ♡
+        </button>
+
+        <p id="mensagem-carrinho-produto"></p>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+</body>
+</html>

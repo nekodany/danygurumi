@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amigurumi Abelha | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produto.css">
+
+    <script src="script.js" defer></script>
+    <script src="amigurumi-abelha.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <!-- PRODUTO: GALERIA + INFORMAÇÕES -->
+        <section class="produto-individual">
+
+            <!-- GALERIA -->
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/amigurumi-abelha1.jpg"
+                        alt="Amigurumi Abelha Amarela e Preta"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/amigurumi-abelha1.jpg', this)">
+                        <img src="imagens/amigurumi-abelha1.jpg" alt="Abelha amarela e preta - foto 1">
+                    </button>
+
+                    
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/amigurumi-abelha-rosa1.jpg', this)">
+                        <img src="imagens/amigurumi-abelha-rosa1.jpg" alt="Abelha rosa e branca - foto 1">
+                    </button>
+
+                    
+
+                </div>
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">
+                    AMIGURUMI • PELÚCIAS
+                </span>
+
+                <h1>Amigurumi Abelha</h1>
+
+                <p class="descricao-produto">
+                    Uma abelhinha superfofa, feita à mão em crochê,
+                    com detalhes delicados e muito carinho em cada ponto.
+                    Perfeita para decorar, colecionar ou presentear alguém especial!
+                </p>
+
+                <p class="preco-individual" id="precoProduto">
+                    R$ 130,00
+                </p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> Fio Amigurumi Chenille da Círculo</p>
+                    <p><strong>Comprimento:</strong> aproximadamente 17 a 20 cm</p>
+                    <p><strong>Altura com as asas:</strong> aproximadamente 13 a 15 cm</p>
+                    <p><strong>Produção:</strong> artesanal, feito à mão</p>
+                </div>
+
+                <!-- ESCOLHA DA ABELHA -->
+                <div class="opcao-produto">
+                    <strong>Escolha sua abelhinha</strong>
+
+                    <div class="opcoes-buque">
+
+                        <label>
+                            <input type="radio" name="modeloAbelha" value="amarela" checked>
+                            Amarela e Preta
+                        </label>
+
+                        <label>
+                            <input type="radio" name="modeloAbelha" value="rosa">
+                            Rosa e Branca
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="aviso-artesanal">
+                    ✨ Produto artesanal, feito com carinho especialmente para você!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- OPÇÕES DE PRESENTE -->
+        <section class="opcao-produto opcoes-presente">
+
+            <strong>🎁 Deseja que seu pedido seja para presente?</strong>
+
+            <div class="escolha-presente">
+
+                <label>
+                    <input type="radio" name="presente" value="nao" checked>
+                    Não, é para mim
+                </label>
+
+                <label>
+                    <input type="radio" name="presente" value="sim">
+                    Sim, é para presente (+ R$ 5,00)
+                </label>
+
+            </div>
+
+            <div id="detalhesPresente" hidden>
+
+                <p><strong>🎀 A embalagem será para:</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menino">
+                        Menino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menina">
+                        Menina
+                    </label>
+
+
+                </div>
+
+                <p><strong>💌 Deseja incluir uma cartinha?</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="cartinha" value="nao" checked>
+                        Não
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cartinha" value="sim">
+                        Sim
+                    </label>
+
+                </div>
+
+                <div id="campoCartinha" hidden>
+                    <textarea
+                        id="mensagemCartinha"
+                        placeholder="Escreva aqui a mensagem que deseja colocar na cartinha..."
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR AO CARRINHO -->
+        <button
+            type="button"
+            id="adicionar-produto"
+            class="botao-adicionar-produto"
+        >
+            Adicionar ao carrinho ♡
+        </button>
+
+        <p id="mensagem-carrinho-produto"></p>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+</body>
+</html>

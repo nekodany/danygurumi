@@ -1,381 +1,382 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10132F">
 
     <title>Loja | Danygurumi</title>
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Conheça as criações artesanais da Danygurumi.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
 </head>
 
+<body class="pagina-loja">
 
-<body>
-
-
-<header>
-
-    <div class="logo">
-        Danygurumi
-    </div>
-
-
-    <nav>
-
-        <a href="index.html">
-            Início
-        </a>
-
-        <a href="loja.html">
-            Loja
-        </a>
-
-        <a href="encomendas.html">
-            Encomendas
-        </a>
-
-        <a href="sobre.html">
-            Sobre
-        </a>
-
-    </nav>
-
-</header>
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
 
 
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">danygurumi<span>♡</span></a>
 
-<section class="loja">
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html" class="ativo">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
 
-    <h1>
-        Nossa Loja
-    </h1>
+    <main>
 
+        <button class="voltar-loja" onclick="history.length > 1 ? history.back() : location.href='index.html'">
+    ← VOLTAR
+</button>
 
-    <p class="subtitulo-loja">
-        Encontre uma peça feita à mão especialmente para você 💗
-    </p>
+        <!-- CENÁRIO PRINCIPAL DA LOJA -->
+        <section class="banner-loja">
 
+            <div class="banner-loja-conteudo">
 
+                <span class="banner-loja-detalhe">
+                    ✦ UM UNIVERSO FEITO À MÃO ✦
+                </span>
 
-    <div class="loja-container">
+                <h1>LOJA</h1>
 
+                <p>
+                    Pequenos encantos de outro universo.
+                    Feitos fio por fio, com carinho.
+                </p>
 
-        <!-- ========================================
-            FLOR AZUL
-        ========================================= -->
+                <span class="banner-loja-coracao">♡</span>
 
-        <div class="produto">
+            </div>
 
-            <img
-                src="imagens/florazul.jpg"
-                alt="Flor Azul">
+            
+<!-- ESPAÇO RESERVADO PARA A PERSONAGEM -->
+<div class="personagem-loja">
 
+    <div class="moldura-personagem-loja">
 
-            <h3>
-                Flor Azul
-            </h3>
+        <div class="personagem-placeholder-loja">
 
-
-            <p class="preco">
-                R$ 80,00
-            </p>
-
-
-            <a
-                href="flor-azul.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-
-
-
-        <!-- ========================================
-            FLOR ROXA
-        ========================================= -->
-
-        <div class="produto">
+            <span>✧</span>
 
             <img
-                src="imagens/florroxa.jpg"
-                alt="Flor Roxa">
-
-
-            <h3>
-                Flor Roxa
-            </h3>
-
-
-            <p class="preco">
-                R$ 80,00
-            </p>
-
-
-            <a
-                href="flor-azul.html?cor=roxa"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
+                src="imagens/personagem-loja.jpg"
+                alt="Neko Dany trabalhando no ateliê"
+                class="imagem-personagem-loja"
+            >
 
         </div>
-
-
-
-        <!-- ========================================
-            BUQUÊ DE ROSAS
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/buque.jpg"
-                alt="Buquê de Rosas">
-
-
-            <h3>
-                Buquê de Rosas
-            </h3>
-
-
-            <p class="preco">
-                R$ 130,00
-            </p>
-
-
-            <a
-                href="buque.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-
-         <!-- ========================================
-            CESTA DE ROSAS
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/cestaderosas.jpg"
-                alt="Cesta de Rosas">
-
-
-            <h3>
-                Cesta de Rosas
-            </h3>
-
-
-            <p class="preco">
-                R$ 220,00
-            </p>
-
-
-            <a
-                href="cestaderosas.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-        
-
-    <!-- ========================================
-            CHAVEIRO DE SAPO
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/chaveirosapo.jpg"
-                alt="Chaveiro de Sapo">
-
-
-            <h3>
-                Chaveiro de Sapo
-            </h3>
-
-
-            <p class="preco">
-                R$ 25,00
-            </p>
-
-
-            <a
-                href="chaveirosapo.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-
-
-        <!-- ========================================
-            CHAVEIRO DE MORANGO
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/chaveiromorango.jpg"
-                alt="Chaveiro de Morango">
-
-
-            <h3>
-                Chaveiro de Morango
-            </h3>
-
-
-            <p class="preco">
-                R$ 25,00
-            </p>
-
-
-            <a
-                href="chaveiromorango.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-
-        <!-- ========================================
-            ALMOFADA MORANGO
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/almofadamorango.jpg"
-                alt="Almofada de Morango">
-
-
-            <h3>
-                Almofada de Morango
-            </h3>
-
-
-            <p class="preco">
-                R$ 120,00
-            </p>
-
-
-            <a
-                href="almofadamorango.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-
-
-        <!-- ========================================
-            CHAVEIRO DE FLOR LARANJA
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/chaveiroflorlaranja.jpg"
-                alt="Chaveiro de Flor Amarela">
-
-
-            <h3>
-                Chaveiro de Flor Laranja
-            </h3>
-
-
-            <p class="preco">
-                R$ 15,00
-            </p>
-
-
-            <a
-                href="chaveiroflorlaranja.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-        
-<!-- ========================================
-            CHAVEIRO DE BALEIA
-        ========================================= -->
-
-        <div class="produto">
-
-            <img
-                src="imagens/chaveirobaleia.jpg"
-                alt="Chaveiro de Baleia">
-
-
-            <h3>
-                Chaveiro de Baleia
-            </h3>
-
-
-            <p class="preco">
-                R$ 25,00
-            </p>
-
-
-            <a
-                href="chaveirobaleia.html"
-                class="botao-produto">
-
-                Ver produtos
-
-            </a>
-
-        </div>
-        
-        
-
 
     </div>
 
-</section>
+</div>
+
+
+            <!-- QUADRINHOS FLUTUANTES DOS PRODUTOS -->
+            <div class="produto-flutuante produto-flutuante-1">
+                <img src="imagens/amigurumi-flor-azul.jpg" alt="Almofada Flor Azul">
+                <span>♡</span>
+            </div>
+
+            <div class="produto-flutuante produto-flutuante-2">
+                <img src="imagens/amigurumi-abelha1.jpg" alt="Amigurumi Abelha">
+            </div>
+
+
+            <div class="produto-flutuante produto-flutuante-4">
+                <img src="imagens/cardigan-preto-2cores.jpg" alt="Cardigan Preto 2 Cores">
+            </div>
+
+            <!-- DETALHES DECORATIVOS -->
+            <span class="estrela-loja estrela-1">✦</span>
+            <span class="estrela-loja estrela-2">✧</span>
+            <span class="estrela-loja estrela-3">✦</span>
+            <span class="estrela-loja estrela-4">✧</span>
+
+            <div class="painel-loja-lateral">
+                <span>WELCOME TO</span>
+                <strong>DANYGURUMI</strong>
+                <small>handmade universe</small>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="categorias-loja" id="categorias">
+
+            <div class="titulo-categorias">
+                <span>✦ EXPLORE NOSSO UNIVERSO ✦</span>
+                <h2>Encontre seu encanto</h2>
+                <p>Cada criação tem uma história e um jeitinho especial de ser feita ♡</p>
+            </div>
+
+            <div class="lista-categorias">
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="amigurumi">
+                    <div class="categoria-foto">
+                        <img src="imagens/amigurumi-baleia-rosa.jpg" alt="Amigurumis de crochê">
+                    </div>
+                    <span>Amigurumi</span>
+                </a>
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="tapetes">
+                    <div class="categoria-foto">
+                        <img src="imagens/tapete-bico-flores.jpg" alt="Tapetes de crochê">
+                    </div>
+                    <span>Tapetes</span>
+                </a>
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="chaveiros">
+                    <div class="categoria-foto">
+                        <img src="imagens/chaveiro-baleia1.jpg" alt="Chaveiros de crochê">
+                    </div>
+                    <span>Chaveiros</span>
+                </a>
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="cardigans">
+                    <div class="categoria-foto">
+                        <img src="imagens/cardigan-preto-2cores.jpg" alt="Cardigans de crochê">
+                    </div>
+                    <span>Cardigans</span>
+                </a>
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="mantas">
+                    <div class="categoria-foto">
+                        <img src="imagens/manta-bebe-verde.jpg" alt="Mantas de crochê">
+                    </div>
+                    <span>Mantas</span>
+                </a>
+
+                <a href="#produtos" class="categoria-redonda" data-filtro="bolsas">
+                    <div class="categoria-foto">
+                        <img src="imagens/bolsa-tote-offwhite.jpg" alt="Bolsas de crochê">
+                    </div>
+                    <span>Bolsas</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- VITRINE DE PRODUTOS -->
+        <section class="vitrine-loja" id="produtos">
+
+            <div class="titulo-categorias">
+                <span>✧ NOSSO CATÁLOGO ✧</span>
+                <h2>Peças feitas com carinho</h2>
+                <p>Escolha seu próximo encanto ♡</p>
+            </div>
+
+            <div class="grade-produtos">
+
+                <article class="produto" data-categoria="chaveiros">
+    <a href="produto.html" class="link-produto">
+        <img
+            src="imagens/chaveiro-baleia1.jpg"
+            alt="Chaveiro Baleia"
+        >
+        <h3>Chaveiro Baleia</h3>
+        <p class="preco">R$ 25,00</p>
+    </a>
+
+</article>
+
+
+<!-- ALMOFADA AMIGURUMI BUQUÊ -->
+<article class="produto" data-categoria="amigurumi">
+    <a href="almofada-buque.html" class="link-produto">
+        <img
+            src="imagens/amigurumi-buque-rosas1.jpg"
+            alt="Almofada Amigurumi Buquê de Rosas"
+        >
+        <h3>Almofada Amigurumi Buquê</h3>
+        <p class="preco">A partir de R$ 120,00</p>
+    </a>
+
+
+</article>
 
 
 
-<footer>
+<!-- AMIGURUMI ABELHA -->
+<article class="produto" data-categoria="amigurumi">
+    <a href="amigurumi-abelha.html" class="link-produto">
+        <img
+            src="imagens/amigurumi-abelha1.jpg"
+            alt="Amigurumi Abelha Amarela e Preta"
+        >
+        <h3>Amigurumi Abelha</h3>
+        <p class="preco">R$ 130,00</p>
+    </a>
+</article>
 
-    <p>
-        © 2026 Danygurumi — Feito à mão com amor 💗
-    </p>
 
-</footer>
 
+
+<!-- AMIGURUMI BALEIA -->
+<article class="produto" data-categoria="amigurumi">
+    <a href="amigurumi-baleia.html" class="link-produto">
+        <img
+            src="imagens/amigurumi-baleia-azul-escuro.jpg"
+            alt="Amigurumi Baleia Azul-Escuro"
+        >
+        <h3>Amigurumi Baleia</h3>
+        <p class="preco">R$ 145,00</p>
+    </a>
+</article>
+
+<!-- TAPETE FOLHA NATALINO -->
+<article class="produto" data-categoria="tapetes">
+    <a href="tapete-folha-natalino.html" class="link-produto">
+        <img
+            src="imagens/tapete-folha-vermelho-natalino1.jpg"
+            alt="Tapete Folha Natalino Vermelho e Branco"
+        >
+        <h3>Tapete Folha Natalino</h3>
+        <p class="preco">R$ 180,00</p>
+    </a>
+</article>
+
+
+<!-- KIT TAPETE FOLHA NATALINO -->
+<article class="produto" data-categoria="tapetes">
+    <a href="kit-tapete-folha-natalino.html" class="link-produto">
+        <img
+            src="imagens/kit-tapete-folha-vermelho-natalino1.jpg"
+            alt="Kit Tapete Folha Natalino Vermelho e Branco"
+        >
+        <h3>Kit Tapete Folha Natalino</h3>
+        <p class="preco">R$ 480,00</p>
+    </a>
+</article>
+
+
+
+<!-- CARDIGAN DE CROCHÊ 2 CORES -->
+<article class="produto" data-categoria="cardigans">
+    <a href="cardigan-2cores.html" class="link-produto">
+        <img
+            src="imagens/cardigan-rosa-2cores.jpg"
+            alt="Cardigan de Crochê Rosa de Duas Cores"
+        >
+        <h3>Cardigan de Crochê — 2 Cores</h3>
+        <p class="preco">R$ 620,00</p>
+    </a>
+</article>
+
+<!-- MANTA DE BEBÊ ESTRELA -->
+<article class="produto" data-categoria="mantas">
+    <a href="manta-bebe-estrela.html" class="link-produto">
+        <img
+            src="imagens/manta-bebe-azul.jpg"
+            alt="Manta de Bebê Estrela Azul"
+        >
+        <h3>Manta de Bebê Estrela</h3>
+        <p class="preco">R$ 265,00</p>
+    </a>
+</article>
+
+
+
+<!-- BOLSA TOTE ARTESANAL -->
+<article class="produto" data-categoria="bolsas">
+    <a href="bolsa-tote.html" class="link-produto">
+        <img
+            src="imagens/bolsa-tote-OffWhite.jpg"
+            alt="Bolsa Tote Artesanal Off-White"
+        >
+        <h3>Bolsa Tote Artesanal</h3>
+        <p class="preco">R$ 189,90</p>
+        <p class="descricao-brinde">🎁 Brinde de lançamento: chaveiro artesanal surpresa grátis!</p>
+    </a>
+</article>
+
+
+<!-- ALMOFADA AMIGURUMI DE FLOR -->
+<article class="produto" data-categoria="almofadas">
+    <a href="almofada-flor.html" class="link-produto">
+        <img
+            src="imagens/amigurumi-flor-azul.jpg"
+            alt="Almofada Amigurumi de Flor Azul"
+        >
+        <h3>Almofada Amigurumi de Flor</h3>
+        <p class="preco">R$ 179,99</p>
+    </a>
+</article>
+
+
+
+<!-- CARDIGAN LATTE -->
+<article class="produto" data-categoria="cardigans">
+    <a href="cardigan-latte.html" class="link-produto">
+        <img
+            src="imagens/cardigan-latte-offwhite.jpg"
+            alt="Cardigan Latte Off White"
+        >
+        <h3>Cardigan Latte</h3>
+        <p class="preco">R$ 310,00</p>
+    </a>
+</article>
+
+
+
+                
+
+            </div>
+
+            <p class="mensagem-sem-produtos" hidden>
+                Ainda não temos produtos cadastrados nesta categoria.
+                Volte em breve para conhecer nossas novidades! ♡
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+
+        <a class="logo" href="index.html">danygurumi<span>♡</span></a>
+
+        <p>Feito à mão com amor, fio por fio.</p>
+
+        <a
+            class="botao-instagram"
+            href="https://www.instagram.com/danygurumi.atelie/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            ♡ Conheça nosso Instagram
+        </a>
+
+        <p class="direitos">
+            © 2026 Danygurumi. Feito à mão com carinho.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>

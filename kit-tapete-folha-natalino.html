@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kit Tapete Folha Natalino | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produto.css">
+
+    <script src="script.js" defer></script>
+    <script src="kit-tapete-folha-natalino.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <!-- PRODUTO: GALERIA + INFORMAÇÕES -->
+        <section class="produto-individual">
+
+            <!-- GALERIA -->
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/kit-tapete-folha-vermelho-natalino1.jpg"
+                        alt="Kit Tapete Folha Natalino Vermelho e Branco - foto 1"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/kit-tapete-folha-vermelho-natalino1.jpg', this)">
+                        <img src="imagens/kit-tapete-folha-vermelho-natalino1.jpg" alt="Kit vermelho e branco - foto 1">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/kit-tapete-folha-vermelho-natalino2.jpg', this)">
+                        <img src="imagens/kit-tapete-folha-vermelho-natalino2.jpg" alt="Kit vermelho e branco - foto 2">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/kit-tapete-folha-azul-natalino1.jpg', this)">
+                        <img src="imagens/kit-tapete-folha-azul-natalino1.jpg" alt="Kit azul e branco - foto 1">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/kit-tapete-folha-azul-natalino2.jpg', this)">
+                        <img src="imagens/kit-tapete-folha-azul-natalino2.jpg" alt="Kit azul e branco - foto 2">
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">
+                    TAPETES • KITS DE DECORAÇÃO
+                </span>
+
+                <h1>Kit Tapete Folha Natalino</h1>
+
+                <p class="descricao-produto">
+                    Um lindo conjunto de crochê com três peças,
+                    confeccionado à mão com o delicado padrão de folhas
+                    natalinas. Ideal para deixar sua casa ainda mais
+                    aconchegante e especial durante as festas de fim de ano!
+                </p>
+
+                <p class="preco-individual" id="precoProduto">
+                    R$ 480,00
+                </p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> 100% fio Barroco</p>
+                    <p><strong>Quantidade:</strong> 3 peças</p>
+                    <p><strong>Tapetes:</strong> 2 peças de aproximadamente 80 × 57 cm cada</p>
+                    <p><strong>Passadeira:</strong> aproximadamente 120 cm de comprimento</p>
+                    <p><strong>Produção:</strong> artesanal, feito à mão</p>
+                </div>
+
+                <!-- ESCOLHA DAS CORES -->
+                <div class="opcao-produto">
+                    <strong>Escolha sua combinação de cores</strong>
+
+                    <div class="opcoes-buque">
+
+                        <label>
+                            <input type="radio" name="modeloKit" value="vermelho" checked>
+                            Vermelho e Branco
+                        </label>
+
+                        <label>
+                            <input type="radio" name="modeloKit" value="azul">
+                            Azul e Branco
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="aviso-artesanal">
+                    ✨ Produto artesanal, feito com carinho especialmente para você!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- OPÇÕES DE PRESENTE -->
+        <section class="opcao-produto opcoes-presente">
+
+            <strong>🎁 Deseja que seu pedido seja para presente?</strong>
+
+            <div class="escolha-presente">
+
+                <label>
+                    <input type="radio" name="presente" value="nao" checked>
+                    Não, é para mim
+                </label>
+
+                <label>
+                    <input type="radio" name="presente" value="sim">
+                    Sim, é para presente (+ R$ 5,00)
+                </label>
+
+            </div>
+
+            <div id="detalhesPresente" hidden>
+
+                <p><strong>🎀 A embalagem será para:</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menino">
+                        Menino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menina">
+                        Menina
+                    </label>
+
+                </div>
+
+                <p><strong>💌 Deseja incluir uma cartinha?</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="cartinha" value="nao" checked>
+                        Não
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cartinha" value="sim">
+                        Sim
+                    </label>
+
+                </div>
+
+                <div id="campoCartinha" hidden>
+                    <textarea
+                        id="mensagemCartinha"
+                        placeholder="Escreva aqui a mensagem que deseja colocar na cartinha..."
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR AO CARRINHO -->
+        <button
+            type="button"
+            id="adicionar-produto"
+            class="botao-adicionar-produto"
+        >
+            Adicionar ao carrinho ♡
+        </button>
+
+        <p id="mensagem-carrinho-produto"></p>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+</body>
+</html>

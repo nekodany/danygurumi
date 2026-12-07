@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="produto.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chaveiro Baleia | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<script src="produto.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+<!-- CARRINHO FLUTUANTE -->
+<a href="carrinho.html" class="botao-carrinho-flutuante">
+    <span class="icone-carrinho">🛍️</span>
+    <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+    <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+</a>
+
+
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <section class="produto-individual">
+
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/chaveiro-baleia1.jpg"
+                        alt="Chaveiro Baleia Danygurumi"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/chaveiro-baleia1.jpg', this)">
+                        <img src="imagens/chaveiro-baleia1.jpg" alt="Chaveiro Baleia - foto 1">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/chaveiro-baleia2.jpg', this)">
+                        <img src="imagens/chaveiro-baleia2.jpg" alt="Chaveiro Baleia - foto 2">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/chaveiro-baleia3.jpg', this)">
+                        <img src="imagens/chaveiro-baleia3.jpg" alt="Chaveiro Baleia - foto 3">
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">AMIGURUMI • CHAVEIROS</span>
+
+                <h1>Chaveiro Baleia</h1>
+
+                <p class="descricao-produto">
+                    Uma pequena baleia feita à mão, com muito carinho,
+                    para acompanhar você em todos os lugares. ♡
+                </p>
+
+                <p class="preco-individual">R$ 25,00</p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> Linha Amigurumi Chenille</p>
+                    <p><strong>Largura:</strong> aproximadamente 3 cm</p>
+                    <p><strong>Comprimento:</strong> aproximadamente 7 cm</p>
+                    <p><strong>Argola:</strong> prata</p>
+                </div>
+
+                <div class="opcao-produto">
+                    <strong>Cor disponível</strong>
+                    <p>Modelo único, conforme as fotos.</p>
+                </div>
+
+                <div class="opcao-produto">
+                    <strong>Argola</strong>
+                    <p>Prata</p>
+                </div>
+
+                <button
+                    type="button"
+                    id="adicionar-produto"
+                    class="botao-adicionar-produto"
+                >
+                    Adicionar ao carrinho ♡
+                </button>
+
+                <p class="aviso-artesanal">
+                    ✨ Produto artesanal, feito à mão com carinho.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+    <script>
+        function trocarFotoProduto(caminho, botao) {
+            document.getElementById("fotoPrincipal").src = caminho;
+
+            document.querySelectorAll(".miniatura").forEach(miniatura => {
+                miniatura.classList.remove("ativa");
+            });
+
+            botao.classList.add("ativa");
+        }
+
+</script>
+
+
+</body>
+</html>

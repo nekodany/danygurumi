@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bolsa Tote Artesanal | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produto.css">
+
+    <script src="script.js" defer></script>
+    <script src="bolsa-tote.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <!-- PRODUTO: GALERIA + INFORMAÇÕES -->
+        <section class="produto-individual">
+
+            <!-- GALERIA -->
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/bolsa-tote-offwhite.jpg"
+                        alt="Bolsa Tote Artesanal Off-White"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/bolsa-tote-offwhite.jpg', this)">
+                        <img src="imagens/bolsa-tote-offwhite.jpg" alt="Bolsa Tote Off-White">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/bolsa-tote-bordo.jpg', this)">
+                        <img src="imagens/bolsa-tote-bordo.jpg" alt="Bolsa Tote Bordô">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/bolsa-tote-camel.jpg', this)">
+                        <img src="imagens/bolsa-tote-camel.jpg" alt="Bolsa Tote Camel">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/bolsa-tote-musgo.jpg', this)">
+                        <img src="imagens/bolsa-tote-musgo.jpg" alt="Bolsa Tote Verde Musgo">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/bolsa-tote-marinho.jpg', this)">
+                        <img src="imagens/bolsa-tote-marinho.jpg" alt="Bolsa Tote Azul Marinho">
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">
+                    MODA • ACESSÓRIOS
+                </span>
+
+                <h1>Bolsa Tote Artesanal</h1>
+
+                <p class="descricao-produto">
+                    Leve, estruturada e feita à mão ponto por ponto para
+                    acompanhar você em todos os momentos — do trabalho
+                    ao passeio de fim de semana!
+
+                    Confeccionada com fio de poliéster acetinado de
+                    alta durabilidade, é uma peça prática, elegante
+                    e confortável para o dia a dia.
+                </p>
+
+                <p class="preco-individual" id="precoProduto">
+                    R$ 189,90
+                </p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> Fio de poliéster acetinado</p>
+                    <p><strong>Altura:</strong> 30 cm</p>
+                    <p><strong>Largura:</strong> 36 cm</p>
+                    <p><strong>Alça:</strong> 110 cm</p>
+                    <p><strong>Durabilidade:</strong> Não desbota</p>
+                    <p><strong>Cuidados:</strong> Pode ser lavada</p>
+                    <p><strong>Produção:</strong> Artesanal, feita à mão</p>
+                </div>
+
+                <!-- ESCOLHA DA BOLSA -->
+                <div class="opcao-produto">
+                    <strong>Escolha sua cor favorita</strong>
+
+                    <div class="opcoes-buque">
+
+                        <label>
+                            <input type="radio" name="corBolsa" value="offwhite" checked>
+                            Off-White
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corBolsa" value="bordo">
+                            Bordô
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corBolsa" value="camel">
+                            Camel
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corBolsa" value="musgo">
+                            Verde Musgo
+                        </label>
+
+                        <label>
+                            <input type="radio" name="corBolsa" value="marinho">
+                            Azul Marinho
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="aviso-artesanal">
+                    🎁 Presente especial de lançamento!
+
+                    Na compra de qualquer cor, você ganha
+                    1 chaveiro artesanal surpresa exclusivo,
+                    feito à mão especialmente para você!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- OPÇÕES DE PRESENTE -->
+        <section class="opcao-produto opcoes-presente">
+
+            <strong>🎁 Deseja que seu pedido seja para presente?</strong>
+
+            <div class="escolha-presente">
+
+                <label>
+                    <input type="radio" name="presente" value="nao" checked>
+                    Não, é para mim
+                </label>
+
+                <label>
+                    <input type="radio" name="presente" value="sim">
+                    Sim, é para presente (+ R$ 5,00)
+                </label>
+
+            </div>
+
+            <div id="detalhesPresente" hidden>
+
+                <p><strong>🎀 A embalagem será para:</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menino">
+                        Menino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menina">
+                        Menina
+                    </label>
+
+                </div>
+
+                <p><strong>💌 Deseja incluir uma cartinha?</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="cartinha" value="nao" checked>
+                        Não
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cartinha" value="sim">
+                        Sim
+                    </label>
+
+                </div>
+
+                <div id="campoCartinha" hidden>
+                    <textarea
+                        id="mensagemCartinha"
+                        placeholder="Escreva aqui a mensagem que deseja colocar na cartinha..."
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR AO CARRINHO -->
+        <button
+            type="button"
+            id="adicionar-produto"
+            class="botao-adicionar-produto"
+        >
+            Adicionar ao carrinho ♡
+        </button>
+
+        <p id="mensagem-carrinho-produto"></p>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+</body>
+</html>

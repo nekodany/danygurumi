@@ -1,0 +1,220 @@
+
+/* =========================================
+   DANYGURUMI — COMUNIDADE
+   TEMA LAVANDA E ROSA
+========================================= */
+
+/* FUNDO GERAL */
+
+body.pagina-comunidade {
+    min-height: 100vh;
+    background: linear-gradient(
+        180deg,
+        #7a5c8c 0%,
+        #9d7bbe 35%,
+        #d68acf 70%,
+        #e6d6f7 100%
+    );
+    color: #f4ecfa;
+}
+
+/* CABEÇALHO */
+
+body.pagina-comunidade .topo {
+    background: #7a5c8c !important;
+    color: #f4ecfa !important;
+    border-bottom: 1px solid rgba(244, 236, 250, 0.2);
+}
+
+body.pagina-comunidade .topo .logo {
+    color: #f4ecfa !important;
+}
+
+body.pagina-comunidade .topo .logo span {
+    color: #d68acf !important;
+}
+
+body.pagina-comunidade .topo nav a {
+    color: #f4ecfa !important;
+    transition: color 0.3s ease;
+}
+
+body.pagina-comunidade .topo nav a:hover,
+body.pagina-comunidade .topo nav a.ativo {
+    color: #e6d6f7 !important;
+}
+
+/* ÁREA DO BOTÃO VOLTAR */
+
+body.pagina-comunidade .area-voltar {
+    background: transparent;
+    padding: 15px 8%;
+}
+
+body.pagina-comunidade .botao-voltar {
+    color: #f4ecfa;
+    border-color: #e6d6f7;
+    transition: 0.3s ease;
+}
+
+body.pagina-comunidade .botao-voltar:hover {
+    background: #e6d6f7;
+    color: #7a5c8c;
+}
+
+/* ÁREA PRINCIPAL */
+
+body.pagina-comunidade .pagina-interna.comunidade {
+    min-height: 75vh;
+    padding: 85px 8%;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 10%,
+            rgba(244, 236, 250, 0.22),
+            transparent 42%
+        ),
+        transparent !important;
+
+    color: #f4ecfa !important;
+}
+
+/* TÍTULO PRINCIPAL */
+
+body.pagina-comunidade .pagina-interna.comunidade h1 {
+    max-width: 900px;
+    margin: 22px auto;
+    color: #f4ecfa !important;
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.15;
+}
+
+/* TEXTO DE APRESENTAÇÃO */
+
+body.pagina-comunidade .pagina-interna.comunidade > p {
+    max-width: 680px;
+    margin: 18px auto;
+    color: #f4ecfa !important;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* ETIQUETA SUPERIOR */
+
+body.pagina-comunidade .pagina-interna.comunidade .etiqueta {
+    color: #e6d6f7 !important;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* CARTÃO DA COMUNIDADE */
+
+body.pagina-comunidade .cartao-comunidade {
+    max-width: 650px;
+    margin: 55px auto 20px;
+    padding: 45px 35px;
+
+    background: #f4ecfa !important;
+    color: #7a5c8c !important;
+
+    border: 1px solid #e6d6f7;
+    border-radius: 24px;
+
+    box-shadow: 0 15px 40px rgba(75, 48, 91, 0.18);
+}
+
+/* TÍTULO DO CARTÃO */
+
+body.pagina-comunidade .cartao-comunidade h2 {
+    margin-bottom: 15px;
+    color: #7a5c8c !important;
+    font-size: 28px;
+}
+
+/* TEXTO DO CARTÃO */
+
+body.pagina-comunidade .cartao-comunidade p {
+    color: #7a5c8c !important;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* BOTÃO DO CARTÃO */
+
+body.pagina-comunidade .cartao-comunidade .botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 28px;
+
+    background: #9d7bbe !important;
+    color: #ffffff !important;
+
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+body.pagina-comunidade .cartao-comunidade .botao:hover {
+    background: #7a5c8c !important;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(122, 92, 140, 0.2);
+}
+
+/* RODAPÉ */
+
+body.pagina-comunidade footer {
+    background: #7a5c8c !important;
+    color: #f4ecfa !important;
+
+    border-top: 1px solid rgba(244, 236, 250, 0.2);
+
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* LOGO DO RODAPÉ */
+
+body.pagina-comunidade footer .logo {
+    color: #f4ecfa !important;
+}
+
+body.pagina-comunidade footer .logo span {
+    color: #d68acf !important;
+}
+
+/* TEXTO DO RODAPÉ */
+
+body.pagina-comunidade footer p {
+    color: #e6d6f7 !important;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    body.pagina-comunidade .pagina-interna.comunidade {
+        padding: 60px 6%;
+    }
+
+    body.pagina-comunidade .pagina-interna.comunidade h1 {
+        font-size: 36px;
+    }
+
+    body.pagina-comunidade .cartao-comunidade {
+        padding: 30px 22px;
+        margin-top: 40px;
+    }
+
+    body.pagina-comunidade .cartao-comunidade h2 {
+        font-size: 24px;
+    }
+
+    body.pagina-comunidade .area-voltar {
+        padding: 15px 6%;
+    }
+}

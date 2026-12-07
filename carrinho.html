@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Carrinho | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-carrinho">
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+
+        <a href="index.html" class="logo">
+            Danygurumi
+        </a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTEÚDO DO CARRINHO -->
+    <main class="conteudo-carrinho">
+
+        <a href="javascript:history.back()" class="voltar-carrinho">
+            ← Continuar comprando
+        </a>
+
+        <section class="titulo-carrinho">
+
+            <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+            <h1>Meu Carrinho</h1>
+
+            <p>
+                Suas pequenas escolhas estão se transformando
+                em criações especiais.
+            </p>
+
+        </section>
+
+
+        <!-- PRODUTOS DO CARRINHO -->
+        <section class="area-itens-carrinho">
+
+            <div id="lista-carrinho">
+
+                <!-- Os produtos serão carregados aqui pelo JavaScript -->
+
+            </div>
+
+            <div id="carrinho-vazio" hidden>
+
+                <span>♡</span>
+
+                <h2>Seu carrinho está vazio</h2>
+
+                <p>
+                    Que tal criar uma peça especial para você?
+                </p>
+
+                <a href="montesuapeca.html">
+                    MONTE SUA PEÇA
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUMO DA COMPRA -->
+        <section class="resumo-carrinho" id="resumo-carrinho" hidden>
+
+            <div>
+                <span>Total da sua criação</span>
+
+                <strong id="total-carrinho">
+                    R$ 0,00
+                </strong>
+            </div>
+
+            <button type="button" id="finalizar-pedido">
+                ✧ ENVIAR MEU PEDIDO ✧
+            </button>
+
+            <p>
+                Seu pedido será enviado com todos os detalhes
+                das personalizações escolhidas.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+
+        <p>Feito à mão com amor, fio por fio. ♡</p>
+
+        <span>© Danygurumi</span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,2914 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111020">
+
+    <title>Monte sua Peça | Danygurumi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-monte-pagina">
+
+    <!-- CARRINHO FLUTUANTE -->
+<a href="carrinho.html" class="botao-carrinho-flutuante">
+    <span class="icone-carrinho">🛍️</span>
+    <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+    <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+</a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">danygurumi<span>♡</span></a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html" class="ativo">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+
+    <main class="pagina-monte">
+
+        <!-- DECORAÇÕES CÓSMICAS -->
+        <div class="decoracoes-monte" aria-hidden="true">
+            <span class="lua-monte lua-1">☾</span>
+            <span class="lua-monte lua-2">☽</span>
+            <span class="estrela-monte estrela-1">✧</span>
+            <span class="estrela-monte estrela-2">✦</span>
+            <span class="estrela-monte estrela-3">✧</span>
+            <span class="estrela-monte estrela-4">·</span>
+        </div>
+
+
+        <!-- BOTÃO VOLTAR -->
+        <button class="voltar-monte" type="button"
+            onclick="history.length > 1 ? history.back() : location.href='index.html'">
+            ← VOLTAR
+        </button>
+
+
+        <!-- TÍTULO -->
+        
+<section class="titulo-monte banner-monte">
+
+    <div class="banner-monte-estrelas" aria-hidden="true">
+        <span>✦</span>
+        <span>✧</span>
+        <span>☾</span>
+        <span>✦</span>
+        <span>✧</span>
+    </div>
+
+    <div class="banner-monte-texto">
+        <span class="banner-monte-etiqueta">
+            ✧ DANYGURUMI CREATIVE STUDIO ✧
+        </span>
+
+        <h1>
+            MONTE
+            <span>SUA PEÇA</span>
+        </h1>
+
+        <p>
+            Sua imaginação, nossas mãos e um mundo
+            de possibilidades.
+        </p>
+
+        <div class="linha-decorativa-monte">
+            ─────── ✦ ───────
+        </div>
+    </div>
+
+    <!-- FOTOS DOS PRODUTOS -->
+    <div class="banner-monte-produtos">
+
+        <div class="foto-flutuante foto-produto-1">
+            <img src="imagens/tapete-flor-coqueiro.jpg"
+            alt="Cardigan">
+        </div>
+
+        <div class="foto-flutuante foto-produto-2">
+            <img src="imagens/tapete-oval-bico-coracoes.jpg"
+            alt="Manta com estrelas">
+        </div>
+
+        <div class="foto-flutuante foto-produto-3">
+            <img src="imagens/chaveiro-gatinho.jpg"
+            alt="Chaveiro morango">
+        </div>
+
+    </div>
+
+    
+<!-- ESPAÇO RESERVADO PARA A PERSONAGEM -->
+<div class="banner-monte-personagem">
+
+    <div class="personagem-moldura">
+
+        <span>✧</span>
+
+        <img
+            src="imagens/personagem-monte-sua-peca.jpg"
+            alt="Neko Dany no universo Monte sua Peça"
+            class="imagem-personagem-monte"
+        >
+
+    </div>
+
+</div>
+
+    <div class="banner-monte-nuvem nuvem-1"></div>
+    <div class="banner-monte-nuvem nuvem-2"></div>
+
+</section>
+
+
+
+        <!-- ESCOLHA DA CATEGORIA -->
+        <section class="escolha-tipo">
+
+            <div class="etiqueta-painel-monte">
+                <span>01</span>
+                <span>ESCOLHA SUA CRIAÇÃO</span>
+            </div>
+
+            <h2>O que vamos criar hoje?</h2>
+
+            <p>Escolha uma categoria para começar sua criação.</p>
+
+            <div class="opcoes-criacao">
+
+                <button class="opcao-criacao" data-tipo="chaveiro">
+
+                    <div class="ilustracao-opcao ilustracao-chaveiro">
+                        🌷
+                    </div>
+
+                    <span class="numero-opcao">01 / ACESSÓRIOS</span>
+
+                    <h3>Chaveiros</h3>
+
+                    <span>Pequenos detalhes cheios de carinho</span>
+
+                    <span class="detalhe-opcao">✧ EXPLORAR ✧</span>
+
+                </button>
+
+
+                <button class="opcao-criacao" data-tipo="tapete">
+
+                    <div class="ilustracao-opcao ilustracao-tapete">
+                        🧶
+                    </div>
+
+                    <span class="numero-opcao">02 / DECORAÇÃO</span>
+
+                    <h3>Tapetes</h3>
+
+                    <span>Crie um cantinho com sua personalidade</span>
+
+                    <span class="detalhe-opcao">✧ EXPLORAR ✧</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        
+
+
+<!-- ESCOLHA DO MODELO DE CHAVEIRO -->
+<section class="selecao-modelos-chaveiro" id="selecao-modelos-chaveiro" hidden>
+
+    <button class="voltar-modelos-categorias" type="button">
+        ← Voltar aos modelos
+    </button>
+
+    <div class="titulo-personalizador">
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+        <h2>Qual chaveiro vamos criar?</h2>
+        <p>Escolha seu modelo favorito para personalizar.</p>
+    </div>
+
+    <div class="lista-modelos-chaveiro">
+
+        <!-- FLOR PUFF -->
+        <button type="button"
+                class="card-modelo-chaveiro"
+                data-modelo-chaveiro="flor">
+
+            <div class="imagem-modelo-chaveiro">
+                <img src="imagens/chaveiro-flor-puff.jpg"
+                        alt="Chaveiro Flor Puff">
+            </div>
+
+            <span>01 · COLEÇÃO FLORAL</span>
+            <h3>Flor Puff</h3>
+            <p>Uma flor fofinha para levar com você.</p>
+            <strong>✧ PERSONALIZAR ✧</strong>
+
+        </button>
+
+        <!-- GATINHO PUFF -->
+        <button type="button"
+                class="card-modelo-chaveiro"
+                data-modelo-chaveiro="gatinho">
+
+            <div class="imagem-modelo-chaveiro">
+                <img src="imagens/chaveiro-gatinho.jpg"
+                        alt="Chaveiro Gatinho">
+            </div>
+
+            <span>02 · COLEÇÃO FOFURAS</span>
+            <h3>Gatinho Puff</h3>
+            <p>Um gatinho redondinho cheio de personalidade.</p>
+            <strong>✧ PERSONALIZAR ✧</strong>
+
+        </button>
+
+    </div>
+
+</section>
+
+        
+<!-- PERSONALIZADOR FLOR PUFF -->
+<section class="painel-personalizador" id="painel-chaveiro" hidden>
+
+    <button type="button" class="voltar-escolha-modelos-chaveiro">
+        ← Voltar aos modelos
+    </button>
+
+    
+
+    <div class="titulo-personalizador">
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+        <h2>Crie sua Flor Puff</h2>
+        <p>Escolha cada detalhe e veja sua criação ganhar vida.</p>
+    </div>
+
+
+
+    <div class="editor-flor-puff">
+
+        <!-- OPÇÕES SUPERIORES -->
+        <div class="opcoes-flor-superior">
+
+            <div class="controle-flor">
+                <span>01 · TIPO DE FIO</span>
+                <button type="button" data-fio="chenille">Chenille</button>
+                <button type="button" data-fio="soft">Amigurumi Soft</button>
+            </div>
+
+            <div class="controle-flor">
+                <span>02 · COR DAS PÉTALAS</span>
+                <div id="cores-petalas-flor" class="paleta-flor">
+                    <p>Escolha o fio primeiro.</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- ILUSTRAÇÃO CENTRAL -->
+        <div class="palco-flor-puff">
+
+            <span class="estrela-palco estrela-palco-1">✧</span>
+            <span class="estrela-palco estrela-palco-2">✦</span>
+            <span class="estrela-palco estrela-palco-3">✧</span>
+
+            <svg id="ilustracao-flor-puff"
+                    viewBox="0 0 400 430"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Ilustração personalizável de uma flor puff">
+
+                <!-- ARGOLA E CORRENTE -->
+                <g id="argola-flor">
+                    <path d="M200 65 L200 92"
+                            stroke="#C5A9FF"
+                            stroke-width="7"
+                            stroke-linecap="round"
+                            stroke-dasharray="3 7"/>
+
+                    <circle id="cor-argola"
+                            cx="200" cy="42" r="23"
+                            fill="none"
+                            stroke="#C5A9FF"
+                            stroke-width="9"/>
+
+                    <circle cx="200" cy="42" r="13"
+                            fill="none"
+                            stroke="#11152F"
+                            stroke-width="3"/>
+                </g>
+
+                <!-- PÉTALAS -->
+                <g id="petalas-flor"
+                    fill="none"
+                    stroke="#C5A9FF"
+                    stroke-width="5"
+                    stroke-dasharray="5 7">
+
+                    <circle id="petala-1" cx="200" cy="145" r="65"/>
+                    <circle id="petala-2" cx="265" cy="185" r="65"/>
+                    <circle id="petala-3" cx="240" cy="260" r="65"/>
+                    <circle id="petala-4" cx="160" cy="260" r="65"/>
+                    <circle id="petala-5" cx="135" cy="185" r="65"/>
+
+                </g>
+
+                <!-- MIOLO -->
+                <circle id="miolo-flor"
+                        cx="200" cy="205" r="43"
+                        fill="none"
+                        stroke="#C5A9FF"
+                        stroke-width="5"
+                        stroke-dasharray="5 7"/>
+
+                <!-- MINI CORAÇÃO -->
+                <g id="adicional-coracao" hidden>
+                    <path d="M270 300
+                                C245 275 215 300 245 328
+                                L270 350
+                                L295 328
+                                C325 300 295 275 270 300Z"
+                            fill="#F2B6DE"
+                            stroke="#FFFFFF"
+                            stroke-width="3"/>
+                </g>
+
+                <!-- MINI ESTRELA -->
+                <g id="adicional-estrela" hidden>
+                    <path d="M310 115 L320 137 L344 140
+                                L326 157 L330 181
+                                L310 169 L290 181
+                                L294 157 L276 140
+                                L300 137Z"
+                            fill="#C5A9FF"
+                            stroke="#FFFFFF"
+                            stroke-width="3"/>
+                </g>
+
+                <!-- MINI FOLHA -->
+                <g id="adicional-folha" hidden>
+                    <path d="M90 290
+                                C55 255 65 220 115 225
+                                C125 260 110 280 90 290Z"
+                            fill="#91C69B"
+                            stroke="#FFFFFF"
+                            stroke-width="3"/>
+                    <path d="M90 285 L105 240"
+                            stroke="#FFFFFF"
+                            stroke-width="2"/>
+                </g>
+
+                <!-- MINI FLOR -->
+                <g id="adicional-flor" hidden>
+                    <circle cx="105" cy="115" r="16" fill="#F2B6DE"/>
+                    <circle cx="125" cy="115" r="16" fill="#F2B6DE"/>
+                    <circle cx="115" cy="98" r="16" fill="#F2B6DE"/>
+                    <circle cx="115" cy="132" r="16" fill="#F2B6DE"/>
+                    <circle cx="115" cy="115" r="9" fill="#F5D66E"/>
+                </g>
+
+            </svg>
+
+            <div class="legenda-palco">
+                <span>✧ SUA FLOR PUFF ✧</span>
+                <p>Uma criação feita por você.</p>
+            </div>
+
+        </div>
+
+
+        <!-- OPÇÕES INFERIORES -->
+        <div class="opcoes-flor-inferior">
+
+            <div class="controle-flor">
+                <span>03 · COR DO MIOLO</span>
+                <div id="cores-miolo-flor" class="paleta-flor">
+                    <p>Escolha o fio primeiro.</p>
+                </div>
+            </div>
+
+            <div class="controle-flor" id="grupo-argola-flor">
+                <span>04 · COR DA ARGOLA</span>
+                <button type="button" data-argola="dourada">✦ Dourada</button>
+                <button type="button" data-argola="prateada">✧ Prateada</button>
+            </div>
+
+        </div>
+
+
+        <!-- ADICIONAIS -->
+        <div class="controle-adicionais-flor">
+
+            <span>05 · DEIXE SUA FLOR AINDA MAIS ESPECIAL</span>
+
+            <p>Adicione pequenos detalhes à sua criação:</p>
+
+            <div class="botoes-adicionais-flor">
+
+                <button type="button" data-adicional="coracao">
+                    ♡ Mini coração
+                </button>
+
+                <button type="button" data-adicional="flor">
+                    ✿ Mini flor
+                </button>
+
+                <button type="button" data-adicional="folha">
+                    🍃 Mini folha
+                </button>
+
+                <button type="button" data-adicional="estrela">
+                    ✦ Mini estrela
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+<!-- FOTO REAL - ESPAÇO RESERVADO -->
+<div class="foto-real-flor">
+    <div class="foto-pendurada">
+        <span>✧ NOSSA FLOR PUFF ✧</span>
+        <div class="espaco-foto-flor">
+            <div class="espaco-foto-flor">
+    <img
+        src="imagens/chaveiro-flor-puff2.jpg"
+        alt="Flor Puff da Danygurumi"
+    >
+</div>
+        </div>
+    </div>
+</div>
+
+<!-- INFORMAÇÕES E COMPRA -->
+<div class="compra-flor">
+    <div class="informacoes-flor">
+        <span>VALOR DA SUA CRIAÇÃO</span>
+        <h3 id="preco-flor">R$ 25,00</h3>
+        <p>Tamanho aproximado: <strong>3 cm</strong></p>
+    </div>
+
+    <button type="button" id="adicionar-carrinho-flor">
+        ♡ ADICIONAR AO CARRINHO
+    </button>
+
+    <p id="mensagem-carrinho-flor"></p>
+</div>
+
+
+</section>
+
+
+<!-- PERSONALIZADOR GATINHO PUFF -->
+<section class="painel-personalizador" id="painel-gatinho" hidden>
+
+    <button class="voltar-categorias" type="button">
+        ← Voltar às categorias
+    </button>
+
+    <div class="titulo-personalizador">
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+        <h2>Crie seu Gatinho Puff</h2>
+        <p>Escolha as cores e os detalhes do seu gatinho.</p>
+    </div>
+
+    <div class="editor-flor-puff">
+
+        <!-- TIPO DE FIO E CORPO -->
+        <div class="opcoes-flor-superior">
+
+            <div class="controle-flor">
+    <span>01 · TIPO DE FIO</span>
+    <button type="button" class="selecionado" disabled>
+        ✧ Amigurumi Soft
+    </button>
+    <p>Um fio ideal para destacar cada detalhe do seu gatinho.</p>
+</div>
+
+            <div class="controle-flor">
+                <span>02 · COR DO CORPINHO</span>
+                <div id="cores-corpo-gato" class="paleta-flor">
+                    <p>Escolha o fio primeiro.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ILUSTRAÇÃO DO GATINHO -->
+        <div class="palco-flor-puff palco-gatinho">
+
+            <span class="estrela-palco estrela-palco-1">✧</span>
+            <span class="estrela-palco estrela-palco-2">✦</span>
+            <span class="estrela-palco estrela-palco-3">✧</span>
+
+            <svg id="ilustracao-gatinho"
+                    viewBox="0 0 400 430"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Ilustração personalizável de um gatinho de crochê">
+
+                <!-- ARGOLA -->
+                <g id="argola-gato">
+                    <path d="M200 65 L200 95"
+                            stroke="#C5A9FF"
+                            stroke-width="7"
+                            stroke-linecap="round"
+                            stroke-dasharray="3 7"/>
+
+                    <circle id="cor-argola-gato"
+                            cx="200" cy="42" r="23"
+                            fill="none"
+                            stroke="#C5A9FF"
+                            stroke-width="9"/>
+
+                    <circle cx="200" cy="42" r="13"
+                            fill="none"
+                            stroke="#11152F"
+                            stroke-width="3"/>
+                </g>
+
+                <!-- ORELHAS -->
+                <g id="orelhas-gato"
+                    fill="none"
+                    stroke="#C5A9FF"
+                    stroke-width="7"
+                    stroke-linejoin="round"
+                    stroke-dasharray="5 7">
+
+                    <path id="orelha-esquerda"
+                            d="M105 180 L112 105 Q116 88 133 106 L170 155"/>
+
+                    <path id="orelha-direita"
+                            d="M230 155 L267 106 Q284 88 288 105 L295 180"/>
+                </g>
+
+                <!-- CORPINHO -->
+                <path id="corpo-gato"
+                        d="M105 155
+                            Q105 135 130 135
+                            L270 135
+                            Q295 135 295 155
+                            L315 180
+                            Q335 205 335 270
+                            Q335 365 265 370
+                            L135 370
+                            Q65 365 65 270
+                            Q65 205 85 180Z"
+                        fill="none"
+                        stroke="#C5A9FF"
+                        stroke-width="7"
+                        stroke-linejoin="round"
+                        stroke-dasharray="5 8"/>
+
+                <!-- BARRIGUINHA -->
+                <ellipse id="barriga-gato"
+                            cx="200" cy="280"
+                            rx="75" ry="65"
+                            fill="none"
+                            stroke="#FFFFFF"
+                            stroke-width="6"
+                            stroke-dasharray="5 8"/>
+
+                <!-- INTERIOR DAS ORELHAS -->
+                <g id="interior-orelhas-gato"
+                    fill="none"
+                    stroke="#F2B6DE"
+                    stroke-width="5"
+                    stroke-dasharray="4 6">
+                    <path d="M120 145 L128 112 L151 148"/>
+                    <path d="M249 148 L272 112 L280 145"/>
+                </g>
+
+                <!-- LACINHO -->
+<g id="lacinho-gato" hidden>
+    <path d="M200 145
+                C175 115 145 125 160 150
+                C170 165 190 155 200 150
+                C210 155 230 165 240 150
+                C255 125 225 115 200 145Z"
+            fill="#F2A6C7"
+            stroke="#FFFFFF"
+            stroke-width="3"/>
+
+    <circle cx="200" cy="150" r="9"
+            fill="#D96B83"
+            stroke="#FFFFFF"
+            stroke-width="2"/>
+</g>
+
+                <!-- OLHINHOS -->
+                <g id="olhos-gato"
+                    fill="none"
+                    stroke="#FFFFFF"
+                    stroke-width="7"
+                    stroke-linecap="round">
+                    <path d="M145 210 Q155 225 165 210"/>
+                    <path d="M235 210 Q245 225 255 210"/>
+                </g>
+
+                <!-- NARIZ -->
+                <path id="nariz-gato"
+                        d="M190 235 Q200 225 210 235 L200 245Z"
+                        fill="#F2B6DE"/>
+
+                <!-- BOQUINHA -->
+                <path id="boca-gato"
+                        d="M200 245 Q190 260 180 250 M200 245 Q210 260 220 250"
+                        fill="none"
+                        stroke="#FFFFFF"
+                        stroke-width="4"
+                        stroke-linecap="round"/>
+
+                <!-- BIGODES -->
+                <g id="bigodes-gato"
+                    fill="none"
+                    stroke="#FFFFFF"
+                    stroke-width="3"
+                    stroke-linecap="round">
+                    <path d="M125 240 L85 230 M125 250 L82 255"/>
+                    <path d="M275 240 L315 230 M275 250 L318 255"/>
+                </g>
+
+                <!-- RABINHO -->
+                <path id="rabinho-gato"
+                        d="M315 330 Q365 345 345 300"
+                        fill="none"
+                        stroke="#C5A9FF"
+                        stroke-width="13"
+                        stroke-linecap="round"
+                        stroke-dasharray="5 7"/>
+
+            </svg>
+
+            <div class="legenda-palco">
+                <span>✧ SEU GATINHO PUFF ✧</span>
+                <p>Uma fofura feita por você.</p>
+            </div>
+
+        </div>
+
+        <!-- BARRIGUINHA E ARGOLA -->
+        <div class="opcoes-flor-inferior">
+
+            <div class="controle-flor">
+                <span>03 · COR DA BARRIGUINHA</span>
+
+                <button type="button" data-barriga-gato="igual">
+                    ♡ Mesma cor do corpo
+                </button>
+
+                <button type="button" data-barriga-gato="outra">
+                    ✧ Escolher outra cor
+                </button>
+
+                <div id="cores-barriga-gato" class="paleta-flor" hidden>
+                    <p>Escolha a cor da barriguinha.</p>
+                </div>
+            </div>
+
+            <div class="controle-flor">
+                <span>04 · COR DA ARGOLA</span>
+
+                <button type="button" data-argola-gato="dourada">
+                    ✦ Dourada
+                </button>
+
+                <button type="button" data-argola-gato="prateada">
+                    ✧ Prateada
+                </button>
+            </div>
+
+        </div>
+
+        <!-- DETALHES DO GATINHO -->
+        <div class="controle-adicionais-flor">
+
+            <span>05 · DETALHES DO GATINHO</span>
+            <p>Escolha os pequenos detalhes da sua criação:</p>
+
+            <div class="botoes-adicionais-flor">
+
+                <button type="button" data-detalhe-gato="bigodes">
+                    ♡ Com bigodinhos
+                </button>
+
+                <button type="button" data-detalhe-gato="sem-bigodes">
+                    Sem bigodinhos
+                </button>
+
+                <button type="button" data-detalhe-gato="lacinho">
+                    🎀 Lacinho
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOTO REAL -->
+    <div class="foto-real-flor">
+        <div class="foto-pendurada">
+            <span>✧ NOSSO GATINHO PUFF ✧</span>
+
+            <div class="espaco-foto-flor">
+    <img
+        src="imagens/chaveiro-gatinho2.jpg"
+        alt="Chaveiro Gatinho da Danygurumi"
+    >
+</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMPRA -->
+    <div class="compra-gatinho">
+
+        <div class="informacoes-gatinho">
+            <span>VALOR DA SUA CRIAÇÃO</span>
+            <h3 id="preco-gatinho">R$ 25,00</h3>
+            <p>Tamanho aproximado: <strong>A definir</strong></p>
+        </div>
+
+        <button type="button" id="adicionar-carrinho-gatinho">
+            ♡ ADICIONAR AO CARRINHO
+        </button>
+
+        <p id="mensagem-carrinho-gatinho"></p>
+
+    </div>
+
+</section>
+
+
+    <!-- PERSONALIZADOR DE TAPETES -->
+<section class="painel-personalizador" id="painel-tapete" hidden> 
+
+    <button class="voltar-categorias" type="button">
+        ← Voltar às categorias
+    </button>
+
+<a href="montesuapeca.html" class="botao-voltar-inicio-tapetes">
+    ← Voltar a escolha sua criação 
+</a>
+    
+
+
+
+    <!-- ESCOLHA DO FORMATO -->
+    <div class="categorias-tapetes">
+
+        <div class="titulo-personalizador">
+            <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+            <h2>Escolha seu tapete</h2>
+            <p>Qual formato combina com o seu cantinho?</p>
+        </div>
+
+        <div class="grade-categorias-tapetes">
+
+            <button type="button" class="card-categoria-tapete"
+                data-tipo-tapete="redondo">
+                <div class="imagem-categoria-tapete">◉</div>
+                <h3>Redondo</h3>
+                <p>Modelos circulares e florais</p>
+            </button>
+
+            <button type="button" class="card-categoria-tapete"
+                data-tipo-tapete="oval">
+                <div class="imagem-categoria-tapete">⬭</div>
+                <h3>Oval</h3>
+                <p>Modelos delicados e alongados</p>
+            </button>
+
+            <button type="button" class="card-categoria-tapete"
+                data-tipo-tapete="retangular">
+                <div class="imagem-categoria-tapete">▭</div>
+                <h3>Retangular</h3>
+                <p>Modelos para diversos ambientes</p>
+            </button>
+
+            <button type="button" class="card-categoria-tapete"
+                data-tipo-tapete="meia-lua">
+                <div class="imagem-categoria-tapete">◠</div>
+                <h3>Meia-lua</h3>
+                <p>Ideal para entradas e cantinhos</p>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ESCOLHA DOS MODELOS -->
+    <div class="selecao-modelos-tapete"
+            id="selecao-modelos-tapete" hidden>
+
+        <button type="button" class="voltar-modelos-tapetes">
+            ← Voltar aos formatos
+        </button> 
+
+        <div class="titulo-personalizador">
+            <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+            <h2 id="titulo-modelos-tapete">Modelos de tapetes</h2>
+            <p>Escolha o modelo que deseja personalizar.</p>
+        </div>
+
+        <div class="grade-modelos-tapete"
+                id="grade-modelos-tapete">
+        </div>
+
+    </div>
+
+
+<!-- PERSONALIZADOR: FLOR DE COQUEIRO -->
+<div class="personalizador-modelo-tapete" id="personalizador-flor-coqueiro" hidden>
+
+    <button type="button" class="voltar-lista-modelos-tapete">
+        ← Voltar aos modelos
+    </button>
+
+<!-- CARTÃO DA FOTO REAL -->
+<div class="foto-real-tapete">
+
+    <span class="titulo-foto-tapete">✧ NOSSO TAPETE ✧</span>
+
+    <div class="imagens/tapete-flor-coqueiro.jpg" 
+    alt="Tapete Flor de Coqueiro">
+        <div class="espaco-foto-tapete-flor-coqueiro">
+    <img
+        src="imagens/tapete-flor-coqueiro.jpg"
+        alt="Tapete Flor de Coqueiro"
+    >
+</div>
+    </div>
+
+</div>
+
+    <div class="titulo-personalizador">
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+        <h2>Flor de Coqueiro</h2>
+        <p>Escolha suas cores e crie um tapete único!</p>
+    </div>
+
+    <!-- ESCOLHA DO FIO -->
+<div class="escolha-fio-coqueiro">
+
+    <span>✧ PRIMEIRO, ESCOLHA SEU FIO ✧</span>
+
+    <div class="opcoes-escolha-fio">
+
+        <button type="button" class="botao-escolha-fio" data-fio="natural">
+            <strong>Barroco Natural nº 6</strong>
+            <span>Cor natural do fio</span>
+            <b>R$ 249,90</b>
+        </button>
+
+        <button type="button" class="botao-escolha-fio" data-fio="maxcolor">
+            <strong>Barroco Maxcolor nº 6</strong>
+            <span>Personalize suas cores</span>
+            <b>R$ 269,90</b>
+        </button>
+
+    </div>
+</div>
+
+
+
+    <div class="conteudo-personalizador-tapete">
+
+        <!-- ILUSTRAÇÃO DO TAPETE -->
+        <div class="visualizacao-tapete">
+            <span class="etiqueta-visualizacao">SUA CRIAÇÃO</span>
+
+            <svg id="svg-flor-coqueiro"
+                    viewBox="0 0 500 500"
+                    xmlns="http://www.w3.org/2000/svg">
+
+                <!-- SOMBRA -->
+                <ellipse cx="250" cy="265" rx="205" ry="190"
+                            fill="#000000" opacity=".18"/>
+
+
+
+<!-- 10 PÉTALAS MAIS LARGAS E JUNTINHAS -->
+<g id="petalas-coqueiro"
+    fill="#DDA0C8"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linejoin="round">
+
+    <path id="petala-base"
+            d="M250 28
+                C310 70 320 120 305 155
+                Q250 132 195 155
+                C180 120 190 70 250 28 Z"/>
+
+    <use href="#petala-base" transform="rotate(36 250 250)"/>
+    <use href="#petala-base" transform="rotate(72 250 250)"/>
+    <use href="#petala-base" transform="rotate(108 250 250)"/>
+    <use href="#petala-base" transform="rotate(144 250 250)"/>
+    <use href="#petala-base" transform="rotate(180 250 250)"/>
+    <use href="#petala-base" transform="rotate(216 250 250)"/>
+    <use href="#petala-base" transform="rotate(252 250 250)"/>
+    <use href="#petala-base" transform="rotate(288 250 250)"/>
+    <use href="#petala-base" transform="rotate(324 250 250)"/>
+
+</g>
+
+
+
+<!-- DETALHES RENDADOS DAS 10 PONTAS -->
+<g id="detalhes-rendados-coqueiro"
+    fill="none"
+    stroke="#E6F3FF"
+    stroke-width="3"
+    stroke-linecap="round"
+    opacity=".85">
+
+    <g id="detalhe-petala-coqueiro">
+
+        <!-- CARREIRAS CENTRAIS -->
+        <path d="M250 135 Q230 95 250 48"/>
+        <path d="M250 135 Q270 95 250 48"/>
+
+        <!-- PONTOS VAZADOS -->
+        <path d="M238 112 Q250 102 262 112"/>
+        <path d="M233 95 Q250 85 267 95"/>
+        <path d="M238 77 Q250 67 262 77"/>
+
+        <!-- LATERAIS RENDADAS -->
+        <path d="M225 130 Q205 105 215 75"/>
+        <path d="M275 130 Q295 105 285 75"/>
+
+        <!-- PEQUENOS ARCOZINHOS -->
+        <path d="M220 115 Q250 145 280 115"/>
+        <path d="M228 130 Q250 150 272 130"/>
+
+    </g>
+
+    <!-- REPETIR NAS DEZ PONTAS -->
+    <use href="#detalhe-petala-coqueiro"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(36 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(72 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(108 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(144 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(180 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(216 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(252 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(288 250 250)"/>
+    <use href="#detalhe-petala-coqueiro" transform="rotate(324 250 250)"/>
+
+</g>
+
+
+
+                <!-- PARTE LATERAL -->
+                <circle id="lateral-coqueiro"
+                        cx="250" cy="250" r="112"
+                        fill="#A9C77B"
+                        stroke="#FFFFFF" stroke-width="4"/>
+
+
+
+<!-- VAZADOS AO REDOR DO MIOLO -->
+<g id="vazados-coqueiro"
+    fill="#25213D"
+    stroke="#FFFFFF"
+    stroke-width="3">
+
+    <ellipse cx="250" cy="168" rx="8" ry="13"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(22.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(45 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(67.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(90 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(112.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(135 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(157.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(180 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(202.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(225 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(247.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(270 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(292.5 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(315 250 250)"/>
+    <ellipse cx="250" cy="168" rx="8" ry="13" transform="rotate(337.5 250 250)"/>
+
+</g>
+
+
+                <!-- MIOLO -->
+                <circle id="miolo-coqueiro"
+                        cx="250" cy="250" r="75"
+                        fill="#E8C56B"
+                        stroke="#FFFFFF" stroke-width="4"/>
+
+                <!-- DETALHE CENTRAL -->
+                <circle cx="250" cy="250" r="62"
+                        fill="none"
+                        stroke="#FFFFFF"
+                        stroke-width="3"
+                        stroke-dasharray="5 7"/>
+
+            </svg>
+        </div>
+
+        <!-- OPÇÕES DE CORES -->
+        <div class="controles-tapete">
+
+            <div class="controle-cor-tapete">
+                <span>01 · COR DO MIOLO</span>
+                <div id="cores-miolo-coqueiro" class="paleta-tapete"></div>
+            </div>
+
+            <div class="controle-cor-tapete">
+                <span>02 · COR DA PARTE LATERAL</span>
+                <div id="cores-lateral-coqueiro" class="paleta-tapete"></div>
+            </div>
+
+            <div class="controle-cor-tapete">
+                <span>03 · COR DAS PÉTALAS</span>
+                <div id="cores-petalas-coqueiro" class="paleta-tapete"></div>
+            </div>
+
+            <button type="button" id="tapete-uma-cor">
+                ✧ Quero o tapete inteiro de uma cor
+            </button>
+
+            <div class="resumo-cores-tapete" id="resumo-flor-coqueiro">
+                Suas cores aparecerão aqui.
+            
+
+        
+
+    </div>
+
+        </div>
+
+    </div>
+
+    <!-- DETALHES DO PRODUTO -->
+    <div class="detalhes-produto-tapete">
+
+        <div class="titulo-detalhes-tapete">
+            <span>✧ CONHEÇA SUA PEÇA ✧</span>
+            <h3>Detalhes do produto</h3>
+            <p>Qualidade e carinho em cada ponto.</p>
+        </div>
+
+        <div class="informacoes-produto-tapete">
+
+            <div class="item-detalhe-tapete">
+                <span>🧶</span>
+                <div>
+                    <strong>Fio utilizado</strong>
+                    <p>100% fio Barroco nº 6</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>📏</span>
+                <div>
+                    <strong>Tamanho</strong>
+                    <p>Aproximadamente 120 cm</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>✿</span>
+                <div>
+                    <strong>Produção artesanal</strong>
+                    <p>Feito à mão, especialmente para você.</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>🎨</span>
+                <div>
+                    <strong>Personalização</strong>
+                    <p>Escolha suas cores conforme a cartela do fio selecionado.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="opcoes-fio-preco">
+
+            <div class="opcao-fio-preco">
+                <span>BARROCO NATURAL Nº 6</span>
+                <strong>R$ 249,90</strong>
+            </div>
+
+            <div class="opcao-fio-preco">
+                <span>BARROCO MAXCOLOR Nº 6</span>
+                <strong>R$ 269,90</strong>
+            </div>
+
+        </div>
+
+        <p class="observacao-fio-tapete">
+            As cores disponíveis variam conforme a linha de fio escolhida.
+            Cada peça é confeccionada especialmente para você.
+        </p>
+
+    </div>
+
+        <!-- BOTAO ADICIONAR AO CARRINHO -->
+    <div class="acao-carrinho-tapete">
+        <button type="button" id="adicionar-tapete-coqueiro">
+            ♡ ADICIONAR AO CARRINHO
+        </button>
+
+        <p id="mensagem-carrinho-tapete"></p>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+<!-- =========================================
+        PERSONALIZADOR - TAPETE REDONDO EM CAMADAS
+========================================= -->
+
+<div id="personalizador-redondo-camadas" class="personalizador-modelo-tapete" hidden>
+
+    <!-- VOLTAR -->
+    <button type="button" class="voltar-lista-modelos-tapete">
+        ← Volatr aos modelos
+    </button>
+
+    <!-- FOTO REAL DO PRODUTO -->
+    <div class="foto-real-tapete">
+        <div class="foto-pendurada">
+            <span>✧ NOSSO TAPETE REDONDO EM CAMADAS ✧</span>
+
+            <div class="espaco-foto-tapete">
+                <img
+                    src="imagens/tapete-redondo-camadas.jpg"
+                    alt="Tapete redondo de crochê em camadas nas cores areia, castanho e café"
+                >
+            </div>
+        </div>
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="titulo-personalizador">
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+        <h2>Tapete Redondo em Camadas</h2>
+
+        <p>
+            Uma combinação aconchegante de cores e texturas,
+            feita à mão para deixar seu ambiente ainda mais especial.
+        </p>
+    </div>
+
+    <!-- ESCOLHA DO FIO -->
+    <div class="escolha-fio-coqueiro escolha-fio-camadas">
+
+        <h3>01 · ESCOLHA SEU FIO</h3>
+
+        <p>Selecione a opção de barbante para seu tapete.</p>
+
+        <div class="opcoes-fio-coqueiro">
+
+            <button type="button"
+                class="opcao-fio-camadas selecionado"
+                data-fio="natural"
+                data-preco="389.90">
+
+                <strong>Barroco Natural nº 6</strong>
+                <span>R$ 389,90</span>
+            </button>
+
+            <button type="button"
+                class="opcao-fio-camadas"
+                data-fio="maxcolor"
+                data-preco="439.90">
+
+                <strong>Barroco Maxcolor nº 6</strong>
+                <span>R$ 439,90</span>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- PERSONALIZAÇÃO -->
+    <div class="conteudo-personalizador-tapete">
+
+        <!-- PRÉVIA SVG -->
+        <div class="visualizacao-tapete">
+
+            <span>✧ SUA COMBINAÇÃO ✧</span>
+
+            
+<svg
+    id="svg-redondo-camadas"
+    viewBox="0 0 880 880"
+    xmlns="http://www.w3.org/2000/svg"
+    role="img"
+    aria-label="Tapete redondo em crochê com 14 camadas personalizáveis"
+>
+    <defs>
+        <filter id="sombra-camadas">
+            <feGaussianBlur stdDeviation="7"/>
+        </filter>
+    </defs>
+
+    <!-- SOMBRA -->
+    <circle cx="440" cy="450" r="415"
+            fill="#000" opacity=".16"
+            filter="url(#sombra-camadas)"/>
+
+    <!-- 14 · BICO EXTERNO FINO -->
+    <circle id="camada-14" cx="440" cy="440" r="414"
+            fill="none" stroke="#4B3028"
+            stroke-width="8"
+            stroke-dasharray="13 5"
+            stroke-linecap="round"/>
+
+    <!-- 13 · BICO EXTERNO -->
+    <circle id="camada-13" cx="440" cy="440" r="399"
+            fill="none" stroke="#35221D"
+            stroke-width="14"
+            stroke-dasharray="3 3"/>
+
+    <!-- 12 · BICO FINO -->
+    <circle id="camada-12" cx="440" cy="440" r="386"
+            fill="none" stroke="#D8C9B2"
+            stroke-width="10"
+            stroke-dasharray="5 3"/>
+
+    <!-- 11 · BICO -->
+    <circle id="camada-11" cx="440" cy="440" r="373"
+            fill="none" stroke="#98705A"
+            stroke-width="14"
+            stroke-dasharray="8 3"
+            stroke-linecap="round"/>
+
+    <!-- 10 · BICO -->
+    <circle id="camada-10" cx="440" cy="440" r="358"
+            fill="none" stroke="#35221D"
+            stroke-width="14"
+            stroke-dasharray="7 4"
+            stroke-linecap="round"/>
+
+    <!-- 09 · CARREIRA FINA -->
+    <circle id="camada-9" cx="440" cy="440" r="343"
+            fill="none" stroke="#D8C9B2"
+            stroke-width="12"/>
+
+    <!-- 08 · CARREIRA GROSSA -->
+    <circle id="camada-8" cx="440" cy="440" r="324"
+            fill="none" stroke="#F0E6D5"
+            stroke-width="24"/>
+
+    <!-- 07 · CARREIRA GROSSA -->
+    <circle id="camada-7" cx="440" cy="440" r="286"
+            fill="none" stroke="#98705A"
+            stroke-width="52"/>
+
+    <!-- 06 · CARREIRA FINA -->
+    <circle id="camada-6" cx="440" cy="440" r="252"
+            fill="none" stroke="#E8DCC5"
+            stroke-width="14"/>
+
+    <!-- 05 · CARREIRA GROSSA -->
+    <circle id="camada-5" cx="440" cy="440" r="214"
+            fill="none" stroke="#35221D"
+            stroke-width="58"/>
+
+    <!-- 04 · CARREIRA FINA -->
+    <circle id="camada-4" cx="440" cy="440" r="177"
+            fill="none" stroke="#E8DCC5"
+            stroke-width="14"/>
+
+    <!-- 03 · CAMADA LARGA -->
+    <circle id="camada-3" cx="440" cy="440" r="142"
+            fill="none" stroke="#98705A"
+            stroke-width="48"/>
+
+    <!-- 02 · CAMADA LARGA -->
+    <circle id="camada-2" cx="440" cy="440" r="80"
+            fill="none" stroke="#35221D"
+            stroke-width="72"/>
+
+    <!-- 01 · MIOLO -->
+    <circle id="camada-1" cx="440" cy="440" r="43"
+            fill="#E8DCC5"
+            stroke="#C5B49C"
+            stroke-width="3"/>
+
+    <!-- TEXTURA DO MIOLO -->
+    <g fill="none" stroke="#B7A58D"
+        stroke-width="3" stroke-linecap="round">
+
+        <circle cx="440" cy="440" r="10"/>
+        <circle cx="440" cy="440" r="19"
+                stroke-dasharray="3 4"/>
+        <circle cx="440" cy="440" r="28"
+                stroke-dasharray="3 5"/>
+        <circle cx="440" cy="440" r="36"
+                stroke-dasharray="2 5"/>
+
+        <path d="M440 405 Q451 417 440 428
+                    Q429 417 440 405Z"/>
+        <path d="M475 440 Q463 451 452 440
+                    Q463 429 475 440Z"/>
+        <path d="M440 475 Q429 463 440 452
+                    Q451 463 440 475Z"/>
+        <path d="M405 440 Q417 429 428 440
+                    Q417 451 405 440Z"/>
+    </g>
+
+    <!-- TEXTURA DAS CARREIRAS -->
+    <g fill="none" stroke="#F8F0E5"
+        stroke-width="3" opacity=".55">
+
+        <circle cx="440" cy="440" r="80"
+                stroke-dasharray="3 8"/>
+        <circle cx="440" cy="440" r="142"
+                stroke-dasharray="4 7"/>
+        <circle cx="440" cy="440" r="177"
+                stroke-dasharray="2 6"/>
+        <circle cx="440" cy="440" r="214"
+                stroke-dasharray="4 8"/>
+        <circle cx="440" cy="440" r="252"
+                stroke-dasharray="2 6"/>
+        <circle cx="440" cy="440" r="286"
+                stroke-dasharray="4 8"/>
+        <circle cx="440" cy="440" r="324"
+                stroke-dasharray="3 7"/>
+        <circle cx="440" cy="440" r="343"
+                stroke-dasharray="2 5"/>
+    </g>
+
+    <!-- DETALHES RENDADOS DA BORDA -->
+    <g fill="none" stroke="#F3E9D9"
+        stroke-width="4" stroke-linecap="round"
+        opacity=".9">
+
+        <circle cx="440" cy="440" r="358"
+                stroke-dasharray="2 15"/>
+        <circle cx="440" cy="440" r="373"
+                stroke-dasharray="3 13"/>
+        <circle cx="440" cy="440" r="386"
+                stroke-dasharray="2 12"/>
+        <circle cx="440" cy="440" r="399"
+                stroke-dasharray="3 14"/>
+    </g>
+
+</svg>
+
+
+            <p>Prévia ilustrativa da sua escolha de cores.</p>
+        </div>
+
+        <!-- CONTROLES DE CORES -->
+        <div class="controles-tapete">
+
+            <h3>02 · PERSONALIZE AS CORES</h3>
+
+            <div class="controle-cor-tapete">
+                <span>01 · COR DO CENTRO</span>
+                <div id="cores-centro-camadas" class="paleta-tapete"></div>
+            </div>
+
+            <div class="controle-cor-tapete">
+                <span>02 · COR DA CAMADA DO MEIO</span>
+                <div id="cores-meio-camadas" class="paleta-tapete"></div>
+            </div>
+
+            <div class="controle-cor-tapete">
+                <span>03 · COR DA CAMADA EXTERNA</span>
+                <div id="cores-externa-camadas" class="paleta-tapete"></div>
+            </div>
+
+            <button type="button" id="camadas-uma-cor" class="botao-uma-cor">
+                ✧ TAPETE INTEIRO DE UMA COR
+            </button>
+
+            <div id="resumo-redondo-camadas" class="resumo-cores-tapete">
+                <p>Suas cores selecionadas aparecerão aqui.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DETALHES DO PRODUTO -->
+    <div class="detalhes-produto-tapete">
+
+        <h3>03 · DETALHES DO PRODUTO</h3>
+
+        <div class="lista-detalhes-tapete">
+
+            <p><strong>Material:</strong> 100% fio Barroco nº 6</p>
+
+            <p><strong>Formato:</strong> Redondo</p>
+
+            <p><strong>Diâmetro:</strong> Aproximadamente 1,20 m</p>
+
+            <p><strong>Personalização:</strong> Escolha suas combinações de cores</p>
+
+            <p><strong>Produção:</strong> Peça artesanal feita à mão</p>
+
+        </div>
+
+        <div class="preco-produto-camadas">
+            <span>VALOR DO SEU TAPETE</span>
+            <strong id="preco-redondo-camadas">R$ 389,90</strong>
+            <small id="nome-fio-redondo-camadas">Barroco Natural nº 6</small>
+        </div>
+
+        <p class="observacao-tapete">
+            As cores podem apresentar pequenas variações conforme a disponibilidade
+            dos fios. Cada peça é produzida artesanalmente.
+        </p>
+
+    </div>
+
+    <!-- ADICIONAR AO CARRINHO -->
+    <div class="adicionar-produto-tapete">
+
+        <button type="button" id="adicionar-redondo-camadas">
+            ♡ ADICIONAR AO CARRINHO
+        </button>
+
+        <p id="mensagem-carrinho-redondo-camadas"></p>
+
+    </div>
+
+</div>
+
+<!-- FIM DO PERSONALIZADOR REDONDO EM CAMADAS -->
+
+
+
+
+<!-- =========================================
+        PERSONALIZADOR — TAPETE OVAL BICO DE CORAÇÕES
+========================================= -->
+
+<div class="personalizador-modelo-tapete"
+        id="personalizador-oval-coracoes"
+        hidden>
+
+    <!-- VOLTAR -->
+    <button type="button" class="voltar-lista-modelos-tapete">
+        ← Voltar aos modelos
+    </button>
+
+    <!-- FOTO REAL -->
+    <div class="foto-real-tapete">
+
+        <span class="titulo-foto-tapete">✧ NOSSO TAPETE ✧</span>
+
+        <div class="espaco-foto-tapete">
+            <img
+                src="imagens/tapete-oval-bico-coracoes.jpg"
+                alt="Tapete Oval Bico de Corações"
+            >
+        </div>
+
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="titulo-personalizador">
+
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+        <h2>Tapete Oval Bico de Corações</h2>
+
+        <p>
+            Um tapete delicado com detalhes de corações,
+            feito à mão e personalizado por você.
+        </p>
+
+    </div>
+
+    <!-- ESCOLHA DO FIO -->
+    <div class="escolha-fio-coqueiro">
+
+        <span>✧ PRIMEIRO, ESCOLHA SEU FIO ✧</span>
+
+        <div class="opcoes-escolha-fio">
+
+            <button type="button"
+                    class="botao-escolha-fio"
+                    data-fio="natural">
+
+                <strong>Barroco Natural</strong>
+                <span>Cor natural do fio</span>
+
+            </button>
+
+            <button type="button"
+                    class="botao-escolha-fio"
+                    data-fio="maxcolor">
+
+                <strong>Barroco Maxcolor</strong>
+                <span>Personalize suas cores</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PERSONALIZAÇÃO -->
+    <div class="conteudo-personalizador-tapete">
+
+        <!-- PRÉVIA DO TAPETE -->
+        <div class="visualizacao-tapete">
+
+            <span class="etiqueta-visualizacao">
+                ✧ SUA CRIAÇÃO ✧
+            </span>
+
+            <!-- MANTENHA AQUI O SVG ATUAL INTEIRO,
+                    SEM ALTERAR NENHUM ID OU ELEMENTO -->
+
+            <svg
+    id="svg-tapete-oval-coracoes"
+    viewBox="0 0 700 480"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    role="img"
+    aria-label="Tapete oval de crochê com 18 corações na borda"
+>
+    <defs>
+        <pattern id="croche-natural-coracoes"
+            width="18" height="14"
+            patternUnits="userSpaceOnUse">
+            <path d="M0 7 Q4 0 9 7 T18 7"
+                fill="none" stroke="#a58b70"
+                stroke-width="2" opacity=".5"/>
+            <path d="M0 11 Q4 4 9 11 T18 11"
+                fill="none" stroke="#fff3df"
+                stroke-width="2.5" opacity=".85"/>
+        </pattern>
+
+        <pattern id="croche-borda-coracoes"
+            width="18" height="14"
+            patternUnits="userSpaceOnUse">
+            <path d="M0 7 Q4 0 9 7 T18 7"
+                fill="none" stroke="#711021"
+                stroke-width="2" opacity=".35"/>
+            <path d="M0 11 Q4 4 9 11 T18 11"
+                fill="none" stroke="#f5a1aa"
+                stroke-width="2.5" opacity=".55"/>
+        </pattern>
+
+        <filter id="sombra-coracoes"
+            x="-30%" y="-30%" width="160%" height="170%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+            <feOffset dx="0" dy="4" result="sombra"/>
+            <feComponentTransfer>
+                <feFuncA type="linear" slope=".22"/>
+            </feComponentTransfer>
+            <feMerge>
+                <feMergeNode/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+
+        <!-- Coração: ponta voltada para baixo -->
+        <path id="formato-coracao"
+            d="
+                M0 24
+                C-8 17 -27 5 -27 -10
+                C-27 -28 -6 -32 0 -14
+                C6 -32 27 -28 27 -10
+                C27 5 8 17 0 24 Z
+            "/>
+    </defs>
+
+    <!-- Sombra -->
+    <ellipse cx="350" cy="245"
+        rx="285" ry="155"
+        fill="#000" opacity=".15"/>
+
+    <!-- Base oval Natural -->
+    <ellipse
+        id="oval-base-coracoes"
+        cx="350" cy="235"
+        rx="235" ry="125"
+        fill="#e8d9c2"
+        stroke="#bca58b"
+        stroke-width="3"
+        filter="url(#sombra-coracoes)"
+    />
+
+    <!-- Textura da base -->
+    <ellipse
+        id="textura-base-coracoes"
+        cx="350" cy="235"
+        rx="235" ry="125"
+        fill="url(#croche-natural-coracoes)"
+    />
+
+    <!-- Borda Natural -->
+    <ellipse
+        cx="350" cy="235"
+        rx="263" ry="151"
+        fill="none"
+        stroke="#e8d9c2"
+        stroke-width="9"
+    />
+
+    <!-- 18 CORAÇÕES -->
+    <g
+        id="borda-coracoes"
+        fill="#a9162d"
+        stroke="#e8d9c2"
+        stroke-width="5"
+        stroke-linejoin="round"
+        filter="url(#sombra-coracoes)"
+    >
+        <use xlink:href="#formato-coracao"
+            transform="translate(350 90) rotate(0)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(440.6 98.7) rotate(11.3)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(520.3 123.9) rotate(24.7)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(579.5 162.5) rotate(43.5)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(611 209.8) rotate(72.1)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(611 260.2) rotate(107.9)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(579.5 307.5) rotate(136.5)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(520.3 346.1) rotate(155.3)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(440.6 371.3) rotate(168.7)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(350 380) rotate(180)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(259.4 371.3) rotate(191.3)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(179.7 346.1) rotate(204.7)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(120.5 307.5) rotate(223.5)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(89 260.2) rotate(252.1)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(89 209.8) rotate(287.9)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(120.5 162.5) rotate(316.5)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(179.7 123.9) rotate(335.3)"/>
+        <use xlink:href="#formato-coracao"
+            transform="translate(259.4 98.7) rotate(348.7)"/>
+    </g>
+
+</svg>
+
+            <p>Prévia ilustrativa da sua escolha de cores.</p>
+
+        </div>
+
+        <!-- CONTROLES DE CORES -->
+        <div class="controles-tapete">
+
+            <h3>✧ PERSONALIZE AS CORES ✧</h3>
+
+            <div class="controle-cor-tapete">
+
+                <span>01 · COR DA BASE E DOS CORAÇÕES</span>
+
+                <p>
+                    A base e os corações terão sempre a mesma cor.
+                </p>
+
+                <div id="cores-base-coracoes"
+                        class="paleta-tapete">
+                </div>
+
+            </div>
+
+            <div class="controle-cor-tapete">
+
+                <span>02 · COR DO BICO DE CORAÇÕES</span>
+
+                <p>
+                    Escolha uma cor para o acabamento externo.
+                </p>
+
+                <div id="cores-borda-coracoes"
+                        class="paleta-tapete">
+                </div>
+
+            </div>
+
+            <button type="button"
+                    id="tapete-uma-cor-coracoes"
+                    class="botao-uma-cor">
+                ✧ TAPETE INTEIRO DE UMA COR
+            </button>
+
+            <div id="resumo-oval-coracoes"
+                    class="resumo-cores-tapete">
+                Suas cores aparecerão aqui.
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DETALHES DO PRODUTO -->
+    <div class="detalhes-produto-tapete">
+
+        <div class="titulo-detalhes-tapete">
+
+            <span>✧ CONHEÇA SUA PEÇA ✧</span>
+
+            <h3>Detalhes do produto</h3>
+
+            <p>Qualidade e carinho em cada ponto.</p>
+
+        </div>
+
+        <div class="informacoes-produto-tapete">
+
+            <div class="item-detalhe-tapete">
+                <span>🧶</span>
+                <div>
+                    <strong>Modelo</strong>
+                    <p>Oval Bico de Corações</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>📏</span>
+                <div>
+                    <strong>Medidas</strong>
+                    <p>Aproximadamente 80 × 50 cm</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>✿</span>
+                <div>
+                    <strong>Material</strong>
+                    <p>Barroco Natural ou Barroco Maxcolor</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>🎨</span>
+                <div>
+                    <strong>Consumo de referência</strong>
+                    <p>300 g natural + 113 g colorido</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="opcoes-fio-preco">
+
+            <div class="opcao-fio-preco">
+                <span>BARROCO NATURAL</span>
+                <strong id="preco-fio-natural-coracoes"></strong>
+            </div>
+
+            <div class="opcao-fio-preco">
+                <span>BARROCO MAXCOLOR</span>
+                <strong id="preco-fio-maxcolor-coracoes"></strong>
+            </div>
+
+        </div>
+
+        <p class="observacao-fio-tapete">
+            As medidas e o consumo podem apresentar pequenas
+            variações conforme a tensão dos pontos.
+            Cada peça é produzida artesanalmente.
+        </p>
+
+    </div>
+
+    <!-- CARRINHO -->
+    <div class="acao-carrinho-tapete">
+
+        <button type="button" id="adicionar-tapete-coracoes">
+            ♡ ADICIONAR AO CARRINHO
+        </button>
+
+        <p id="mensagem-carrinho-coracoes"></p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================
+    PERSONALIZADOR — KIT TAPETE RETANGULAR
+    DANYGURUMI
+========================================= -->
+
+<div class="personalizador-modelo-tapete"
+    id="personalizador-retangular"
+    hidden>
+
+    <button type="button" class="voltar-lista-modelos-tapete">
+        ← Voltar aos modelos
+    </button>
+
+    <!-- FOTO REAL DO KIT -->
+    <div class="foto-real-tapete">
+
+        <span class="titulo-foto-tapete">
+            ✧ NOSSO KIT ✧
+        </span>
+
+        <div class="espaco-foto-tapete">
+            <img
+                src="imagens/tapete-retangular.jpg"
+                alt="Kit de três tapetes retangulares de crochê"
+            >
+        </div>
+
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="titulo-personalizador">
+
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+        <h2>Kit Tapetes Retangulares</h2>
+
+        <p>
+            Um conjunto especial feito à mão, com uma passadeira
+            e dois tapetes menores. Escolha sua combinação de cores
+            e personalize as três peças do seu kit!
+        </p>
+
+    </div>
+
+    <!-- KIT COM 3 PEÇAS -->
+    <div class="destaque-kit-retangular">
+
+        <span>♡ KIT COMPLETO — 3 PEÇAS ♡</span>
+
+        <h3>Um conjunto para deixar sua casa ainda mais bonita!</h3>
+
+        <div class="lista-pecas-kit">
+
+            <div class="peca-kit-retangular">
+                <strong>01 Passadeira</strong>
+                <span>120 × 51 cm</span>
+            </div>
+
+            <div class="peca-kit-retangular">
+                <strong>02 Tapetes menores</strong>
+                <span>71 × 51 cm cada</span>
+            </div>
+
+        </div>
+
+        <p>
+            As três peças recebem a mesma combinação de cores
+            escolhida por você no personalizador.
+        </p>
+
+    </div>
+
+    <!-- ESCOLHA DO FIO -->
+    <div class="escolha-fio-coqueiro">
+
+        <span>✧ PRIMEIRO, ESCOLHA SEU FIO ✧</span>
+
+        <div class="opcoes-escolha-fio">
+
+            <button type="button"
+                    class="botao-escolha-fio"
+                    data-fio="natural">
+
+                <strong>Barroco Natural</strong>
+                <span>Kit inteiro na cor natural do fio — R$ 230,00</span>
+
+            </button>
+
+            <button type="button"
+                    class="botao-escolha-fio"
+                    data-fio="maxcolor">
+
+                <strong>Barroco Maxcolor</strong>
+                <span>Personalize a combinação de cores — R$ 270,00</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PERSONALIZAÇÃO -->
+    <div class="conteudo-personalizador-tapete">
+
+        <!-- PRÉVIA DO KIT -->
+        <div class="visualizacao-tapete">
+
+            <span class="etiqueta-visualizacao">
+                ✧ SUA CRIAÇÃO ✧
+            </span>
+
+            <svg
+                id="svg-tapete-retangular"
+                viewBox="0 0 700 620"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Prévia ilustrativa do kit com três tapetes retangulares e sete carreiras de cores"
+            >
+
+                <defs>
+
+                    <!-- TEXTURA DE CROCHÊ -->
+                    <pattern id="textura-croche-retangular"
+                            width="18"
+                            ]height="15"
+                            patternUnits="userSpaceOnUse">
+
+                        <path d="M0 7 Q4 0 9 7 T18 7"
+                            fill="none"
+                            stroke="#fffaf0"
+                            stroke-width="2.5"
+                            opacity=".65"/>
+
+                        <path d="M0 13 Q4 6 9 13 T18 13"
+                            fill="none"
+                            stroke="#a58d70"
+                            stroke-width="1.5"
+                            opacity=".55"/>
+
+                    </pattern>
+
+                    <!-- TEXTURA RENDADA -->
+                    <pattern id="textura-vazada-retangular"
+                            width="22"
+                            height="20"
+                            patternUnits="userSpaceOnUse">
+
+                        <path d="M0 0 L11 10 L22 0
+                                M0 20 L11 10 L22 20"
+                            fill="none"
+                            stroke="#8d765f"
+                            stroke-width="1.5"
+                            opacity=".55"/>
+
+                    </pattern>
+
+                    <!-- SOMBRA -->
+                    <filter id="sombra-kit-retangular"
+                            x="-30%"
+                            y="-30%"
+                            width="160%"
+                            height="170%">
+
+                        <feGaussianBlur in="SourceAlpha"
+                                        stdDeviation="4"/>
+
+                        <feOffset dx="0" dy="4"
+                                result="sombra"/>
+
+                        <feComponentTransfer>
+                            <feFuncA type="linear" slope=".25"/>
+                        </feComponentTransfer>
+
+                        <feMerge>
+                            <feMergeNode/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+
+                    </filter>
+
+                </defs>
+
+                <!-- TAPETE 1 — FUNDO -->
+                <g transform="translate(350 105) rotate(5)"
+                    filter="url(#sombra-kit-retangular)">
+
+                    <!-- CARREIRA 3 — COR 3 -->
+                    <rect class="cor-corpo-retangular"
+                        x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="#D8C2A0"
+                        stroke="#98705A"
+                        stroke-width="2"/>
+
+                    <!-- TEXTURA -->
+                    <rect x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="url(#textura-croche-retangular)"/>
+
+                    <!-- CARREIRA 7 — BICO — COR 3 -->
+                    <rect class="cor-bico-retangular"
+                        x="-176" y="-71"
+                        width="352" height="212"
+                        rx="8"
+                        fill="none"
+                        stroke="#D8C2A0"
+                        stroke-width="12"
+                        ]stroke-dasharray="2 12"
+                        stroke-linecap="round"/>
+
+                    <!-- CARREIRA 2 E 5 — COR 2 -->
+                    <rect class="cor-faixas-retangular"
+                        x="-155" y="-52"
+                        ]width="310" height="174"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="13"/>
+
+                    <!-- CARREIRA 1, 4 E 6 — COR 1 -->
+                    <rect class="cor-centro-retangular"
+                        x="-139" y="-36"
+                        width="278" height="142"
+                        fill="#D99A28"
+                        stroke="#D99A28"
+                        stroke-width="3"/>
+
+                    <!-- TEXTURA VAZADA -->
+                    <rect x="-139" y="-36"
+                        width="278" height="142"
+                        fill="url(#textura-vazada-retangular)"/>
+
+                    <!-- CARREIRA 2 E 5 — COR 2 -->
+                    <rect class="cor-faixas-retangular"
+                        x="-117" y="-17"
+                        width="234" height="104"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="10"/>
+
+                    <!-- CENTRO — COR 1 -->
+                    <rect class="cor-centro-retangular"
+                        x="-100" y="-2"
+                        width="200" height="74"
+                        fill="#D99A28"/>
+
+                    <rect x="-100" y="-2"
+                        width="200" height="74"
+                        fill="url(#textura-croche-retangular)"/>
+
+                </g>
+
+                <!-- TAPETE 2 — MEIO -->
+                <g transform="translate(300 300) rotate(-8)"
+                    filter="url(#sombra-kit-retangular)">
+
+                    <rect class="cor-corpo-retangular"
+                        x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="#D8C2A0"
+                        stroke="#98705A"
+                        stroke-width="2"/>
+
+                    <rect x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="url(#textura-croche-retangular)"/>
+
+                    <rect class="cor-bico-retangular"
+                        x="-176" y="-71"
+                        width="352" height="212"
+                        rx="8"
+                        fill="none"
+                        stroke="#D8C2A0"
+                        stroke-width="12"
+                        stroke-dasharray="2 12"
+                        stroke-linecap="round"/>
+
+                    <rect class="cor-faixas-retangular"
+                        x="-155" y="-52"
+                        width="310" height="174"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="13"/>
+
+                    <rect class="cor-centro-retangular"
+                        x="-139" y="-36"
+                        width="278" height="142"
+                        fill="#D99A28"
+                        stroke="#D99A28"
+                        stroke-width="3"/>
+
+                    <rect x="-139" y="-36"
+                        width="278" height="142"
+                        fill="url(#textura-vazada-retangular)"/>
+
+                    <rect class="cor-faixas-retangular"
+                        x="-117" y="-17"
+                        width="234" height="104"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="10"/>
+
+                    <rect class="cor-centro-retangular"
+                        x="-100" y="-2"
+                        width="200" height="74"
+                        fill="#D99A28"/>
+
+                    <rect x="-100" y="-2"
+                        width="200" height="74"
+                        fill="url(#textura-croche-retangular)"/>
+
+                </g>
+
+                <!-- TAPETE 3 — FRENTE -->
+                <g transform="translate(350 465) rotate(3)"
+                    filter="url(#sombra-kit-retangular)">
+
+                    <rect class="cor-corpo-retangular"
+                        x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="#D8C2A0"
+                        stroke="#98705A"
+                        stroke-width="2"/>
+
+                    <rect x="-180" y="-75"
+                        width="360" height="220"
+                        rx="8"
+                        fill="url(#textura-croche-retangular)"/>
+
+                    <rect class="cor-bico-retangular"
+                        x="-176" y="-71"
+                        width="352" height="212"
+                        rx="8"
+                        fill="none"
+                        stroke="#D8C2A0"
+                        stroke-width="12"
+                        stroke-dasharray="2 12"
+                        stroke-linecap="round"/>
+
+                    <rect class="cor-faixas-retangular"
+                        x="-155" y="-52"
+                        width="310" height="174"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="13"/>
+
+                    <rect class="cor-centro-retangular"
+                        x="-139" y="-36"
+                        width="278" height="142"
+                        fill="#D99A28"
+                        stroke="#D99A28"
+                        stroke-width="3"/>
+
+                    <rect x="-139" y="-36"
+                        width="278" height="142"
+                        fill="url(#textura-vazada-retangular)"/>
+
+                    <rect class="cor-faixas-retangular"
+                        x="-117" y="-17"
+                        width="234" height="104"
+                        fill="none"
+                        stroke="#98705A"
+                        stroke-width="10"/>
+
+                    <rect class="cor-centro-retangular"
+                        x="-100" y="-2"
+                        width="200" height="74"
+                        fill="#D99A28"/>
+
+                    <rect x="-100" y="-2"
+                        width="200" height="74"
+                        fill="url(#textura-croche-retangular)"/>
+
+                </g>
+
+            </svg>
+
+            <p>
+                Prévia ilustrativa das três peças.
+                As cores selecionadas serão utilizadas
+                em todo o kit.
+            </p>
+
+            <div class="legenda-carreiras-retangular">
+
+                <p>
+                    <strong>Cor 1:</strong>
+                    carreiras 1, 4 e 6.
+                </p>
+
+                <p>
+                    <strong>Cor 2:</strong>
+                    carreiras 2 e 5.
+                </p>
+
+                <p>
+                    <strong>Cor 3:</strong>
+                    carreiras 3 e 7, incluindo o bico.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLES DE CORES -->
+        <div class="controles-tapete">
+
+            <h3>✧ PERSONALIZE SEU KIT ✧</h3>
+
+            <p class="aviso-cores-kit">
+                ♡ As cores escolhidas serão aplicadas
+                às três peças do conjunto.
+            </p>
+
+            <!-- COR 1 -->
+            <div class="controle-cor-tapete">
+
+                <span>01 · COR 1 — CARREIRAS 1, 4 E 6</span>
+
+                <p>
+                    Escolha a cor do centro e das carreiras
+                    1, 4 e 6 dos três tapetes.
+                </p>
+
+                <div id="cores-centro-retangular"
+                        class="paleta-tapete">
+                </div>
+
+            </div>
+
+            <!-- COR 2 -->
+            <div class="controle-cor-tapete">
+
+                <span>02 · COR 2 — CARREIRAS 2 E 5</span>
+
+                <p>
+                    Escolha a cor das carreiras 2 e 5
+                    dos três tapetes.
+                </p>
+
+                <div id="cores-faixas-retangular"
+                        class="paleta-tapete">
+                </div>
+
+            </div>
+
+            <!-- COR 3 -->
+            <div class="controle-cor-tapete">
+
+                <span>03 · COR 3 — CARREIRAS 3 E 7</span>
+
+                <p>
+                    Escolha a cor das carreiras 3 e 7,
+                    incluindo o bico dos três tapetes.
+                </p>
+
+                <div id="cores-corpo-retangular"
+                        class="paleta-tapete">
+                </div>
+
+            </div>
+
+            <!-- UMA COR -->
+            <button type="button"
+                    id="tapete-uma-cor-retangular"
+                    class="botao-uma-cor">
+
+                ✧ KIT INTEIRO DE UMA COR
+
+            </button>
+
+            <!-- RESUMO -->
+            <div id="resumo-retangular"
+                    class="resumo-cores-tapete">
+
+                Suas cores aparecerão aqui.
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DETALHES DO KIT -->
+    <div class="detalhes-produto-tapete">
+
+        <div class="titulo-detalhes-tapete">
+
+            <span>✧ CONHEÇA SEU CONJUNTO ✧</span>
+
+            <h3>Um kit, três peças especiais!</h3>
+
+            <p>
+                Produzido artesanalmente com fio Barroco
+                e muito carinho em cada ponto.
+            </p>
+
+        </div>
+
+        <!-- QUANTIDADE DE PEÇAS -->
+        <div class="destaque-kit-retangular">
+
+            <span>♡ KIT COMPLETO COM 3 PEÇAS ♡</span>
+
+            <div class="lista-pecas-kit">
+
+                <div class="peca-kit-retangular">
+                    <strong>01 Passadeira</strong>
+                    <span>120 cm × 51 cm</span>
+                </div>
+
+                <div class="peca-kit-retangular">
+                    <strong>02 Tapetes menores</strong>
+                    <span>71 cm × 51 cm cada</span>
+                </div>
+
+            </div>
+
+            <p>
+                A mesma combinação de cores será
+                utilizada nas três peças.
+            </p>
+
+        </div>
+
+        <!-- INFORMAÇÕES DO MATERIAL -->
+        <div class="informacoes-produto-tapete">
+
+            <div class="item-detalhe-tapete">
+                <span>🧶</span>
+                <div>
+                    <strong>Material</strong>
+                    <p>Fio Barroco</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>⚖️</span>
+                <div>
+                    <strong>Peso total do kit</strong>
+                    <p>Aproximadamente 1.350 g</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>🧵</span>
+                <div>
+                    <strong>Quantidade de fio</strong>
+                    <p>
+                        2 cones de 610 m na cor Barroco Natural
+                        e 1 cone de 610 m para as
+                        outras cores.
+                    </p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>🤍</span>
+                <div>
+                    <strong>Cor mais utilizada</strong>
+                    <p>O Barroco Natural é a cor de maior consumo do kit.</p>
+                </div>
+            </div>
+
+            <div class="item-detalhe-tapete">
+                <span>🎨</span>
+                <div>
+                    <strong>Personalização</strong>
+                    <p>
+                        Escolha as cores que serão
+                        utilizadas nas três peças.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- POR QUE BARROCO -->
+        <div class="destaque-barroco-retangular">
+
+            <span>✧ POR QUE UTILIZAMOS BARROCO? ✧</span>
+
+            <h3>Qualidade e beleza em cada ponto.</h3>
+
+            <p>
+                Escolhemos o fio Barroco para produzir
+                este conjunto por sua qualidade,
+                definição dos pontos e acabamento.
+            </p>
+
+            <p>
+                A combinação do fio com os pontos
+                rendados valoriza os detalhes e deixa
+                cada peça ainda mais especial.
+            </p>
+
+            <p>
+                E o melhor: o kit foi pensado para
+                aproveitar bem o material, com o barroco natural
+                sendo a cor de maior utilização.
+            </p>
+
+        </div>
+
+        <!-- PREÇO -->
+        <div class="preco-kit-retangular">
+
+            <span>♡ VALOR DO KIT COMPLETO ♡</span>
+
+            <strong id="preco-exibido-retangular">
+                A partir de R$ 230,00
+            </strong>
+
+            <p>
+                Você recebe as três peças:
+                1 passadeira + 2 tapetes menores.
+            </p>
+
+            <p>
+                Barroco Natural: R$ 230,00.
+                Barroco Maxcolor: R$ 270,00.
+            </p>
+
+            <p>
+                O valor é referente ao conjunto completo,
+                não a cada tapete individual.
+            </p>
+
+        </div>
+
+        <!-- OBSERVAÇÃO -->
+        <p class="observacao-fio-tapete">
+
+            As medidas e o peso são aproximados e podem
+            apresentar pequenas variações conforme a
+            tensão dos pontos e a produção artesanal.
+
+            Cada kit é confeccionado com cuidado,
+            especialmente para você.
+
+        </p>
+
+    </div>
+
+    <!-- ADICIONAR AO CARRINHO -->
+    <div class="acao-carrinho-tapete">
+
+        <button type="button"
+                id="adicionar-tapete-retangular">
+
+            ♡ ADICIONAR KIT AO CARRINHO
+
+        </button>
+
+        <p id="mensagem-carrinho-retangular"></p>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- =========================================
+    DANYGURUMI — PERSONALIZADOR TAPETE MEIA-LUA
+========================================= -->
+
+<div id="personalizador-meia-lua"
+        class="personalizador-modelo-tapete"
+        hidden>
+
+    <!-- VOLTAR AOS MODELOS -->
+    <button type="button" class="voltar-lista-modelos-tapete">
+        ← Voltar aos modelos
+    </button>
+
+    <!-- FOTO REAL DO PRODUTO -->
+    <div class="foto-real-tapete">
+        <div class="foto-pendurada">
+
+            <span>✧ NOSSO TAPETE MEIA-LUA ✧</span>
+
+            <div class="espaco-foto-tapete">
+                <img
+                    src="imagens/tapete-meia-lua.jpg"
+                    alt="Tapete Meia-Lua de crochê em tons de cru e cinza"
+                >
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="titulo-personalizador">
+
+        <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+        <h2>Tapete Meia-Lua</h2>
+
+        <p>
+            Um toque artesanal de delicadeza e aconchego,
+            com acabamento rendado e formato especial
+            para deixar seu ambiente ainda mais bonito.
+        </p>
+
+    </div>
+
+    <!-- ESCOLHA DO FIO -->
+    <div class="escolha-fio-coqueiro escolha-fio-meia-lua">
+
+        <h3>01 · ESCOLHA SEU FIO</h3>
+
+        <p>
+            Selecione o tipo de barbante para seu tapete.
+        </p>
+
+        <div class="opcoes-fio-coqueiro">
+
+            <button
+                type="button"
+                class="opcao-fio-meia-lua selecionado"
+                data-fio="natural"
+                data-preco="110"
+            >
+                <strong>Barroco Natural nº 6</strong>
+
+                <span>Cor Barroco Natural</span>
+
+                <b>R$ 110,00</b>
+            </button>
+
+            <button
+                type="button"
+                class="opcao-fio-meia-lua"
+                data-fio="maxcolor"
+                data-preco="130"
+            >
+                <strong>Barroco Maxcolor nº 6</strong>
+
+                <span>Escolha uma ou duas cores</span>
+
+                <b>R$ 130,00</b>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PERSONALIZAÇÃO -->
+    <div class="conteudo-personalizador-tapete">
+
+        <!-- PRÉVIA DO TAPETE -->
+        <div class="visualizacao-tapete">
+
+            <span class="etiqueta-visualizacao">
+                ✧ SUA COMBINAÇÃO ✧
+            </span>
+
+            
+
+<svg
+    id="svg-tapete-meia-lua"
+    viewBox="0 0 900 620"
+    xmlns="http://www.w3.org/2000/svg"
+    role="img"
+    aria-label="Prévia do tapete Meia-Lua com faixas curvas e acabamento rendado"
+>
+    <defs>
+        <pattern id="textura-meia-lua" width="18" height="14" patternUnits="userSpaceOnUse">
+            <path
+                d="M1 7 Q5 1 9 7 T17 7"
+                fill="none"
+                stroke="#FFFFFF"
+                stroke-width="1.5"
+                opacity=".35"
+            />
+        </pattern>
+
+        <filter id="sombra-meia-lua">
+            <feGaussianBlur stdDeviation="7"/>
+        </filter>
+    </defs>
+
+    <!-- SOMBRA -->
+    <path
+        d="M90 500 A360 360 0 0 1 810 500 Z"
+        fill="#000"
+        opacity=".22"
+        transform="translate(0 10)"
+        filter="url(#sombra-meia-lua)"
+    />
+
+    <!-- FAIXA EXTERNA -->
+    <path
+        id="meia-lua-externa"
+        d="M90 500
+            A360 360 0 0 1 810 500
+            L690 500
+            A240 240 0 0 0 210 500 Z"
+        fill="#D8C2A0"
+        stroke="#B8A990"
+        stroke-width="3"
+    />
+
+    <!-- FAIXA CENTRAL -->
+    <path
+        id="meia-lua-faixa"
+        d="M210 500
+            A240 240 0 0 1 690 500
+            L600 500
+            A150 150 0 0 0 300 500 Z"
+        fill="#AEB7C2"
+        stroke="#929BA8"
+        stroke-width="3"
+    />
+
+    <!-- CENTRO -->
+    <path
+        id="meia-lua-centro"
+        d="M300 500
+            A150 150 0 0 1 600 500 Z"
+        fill="#D8C2A0"
+        stroke="#B8A990"
+        stroke-width="3"
+    />
+
+    <!-- TEXTURA DE CROCHÊ -->
+    <path
+        d="M90 500 A360 360 0 0 1 810 500
+            L690 500 A240 240 0 0 0 210 500 Z"
+        fill="url(#textura-meia-lua)"
+        pointer-events="none"
+    />
+
+    <path
+        d="M210 500 A240 240 0 0 1 690 500
+            L600 500 A150 150 0 0 0 300 500 Z"
+        fill="url(#textura-meia-lua)"
+        pointer-events="none"
+    />
+
+    <path
+        d="M300 500 A150 150 0 0 1 600 500 Z"
+        fill="url(#textura-meia-lua)"
+        pointer-events="none"
+    />
+
+    <!-- CARREIRAS DE CROCHÊ -->
+    <g
+        fill="none"
+        stroke="#F8F1E7"
+        stroke-width="4"
+        opacity=".75"
+        pointer-events="none"
+    >
+        <path d="M125 500 A325 325 0 0 1 775 500"/>
+        <path d="M155 500 A295 295 0 0 1 745 500"/>
+        <path d="M185 500 A265 265 0 0 1 715 500"/>
+        <path d="M225 500 A225 225 0 0 1 675 500"/>
+        <path d="M260 500 A190 190 0 0 1 640 500"/>
+        <path d="M325 500 A125 125 0 0 1 575 500"/>
+    </g>
+
+    <!-- ACABAMENTO RENDADO EXTERNO -->
+    <path
+        id="meia-lua-rendado"
+        d="M90 500 A360 360 0 0 1 810 500"
+        fill="none"
+        stroke="#F8F1E7"
+        stroke-width="9"
+        stroke-dasharray="2 9"
+        stroke-linecap="round"
+        pointer-events="none"
+    />
+
+    <!-- PONTOS DO ACABAMENTO -->
+    <path
+        d="M105 500 A345 345 0 0 1 795 500"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="3"
+        stroke-dasharray="2 13"
+        opacity=".8"
+        pointer-events="none"
+    />
+
+    <!-- BASE RETA -->
+    <path
+        d="M90 500 H810"
+        fill="none"
+        stroke="#D9D0C2"
+        stroke-width="7"
+        stroke-linecap="round"
+        pointer-events="none"
+    />
+</svg>
+
+
+
+            <p>
+                Prévia ilustrativa da sua escolha de cores.
+            </p>
+
+        </div>
+
+        <!-- CONTROLES DE CORES -->
+        <div class="controles-tapete" id="controles-meia-lua" hidden>
+
+            <h3>02 · PERSONALIZE AS CORES</h3>
+
+            <!-- COR 1 -->
+            <div class="controle-cor-tapete">
+
+                <span>01 · COR DO CORPO DO TAPETE</span>
+
+                <p>
+                    Escolha a cor principal da peça.
+                </p>
+
+                <div
+                    id="cores-corpo-meia-lua"
+                    class="paleta-tapete"
+                ></div>
+
+            </div>
+
+            <!-- COR 2 -->
+            <div
+                class="controle-cor-tapete"
+                id="controle-borda-meia-lua"
+            >
+
+                <span>02 · COR DA BORDA RENDADA</span>
+
+                <p>
+                    Escolha uma segunda cor para o acabamento externo.
+                </p>
+
+                <div
+                    id="cores-borda-meia-lua"
+                    class="paleta-tapete"
+                ></div>
+
+            </div>
+
+            <!-- MODO DE UMA COR -->
+            <button
+                type="button"
+                id="meia-lua-uma-cor"
+                class="botao-uma-cor"
+            >
+                ✧ TAPETE INTEIRO DE UMA COR
+            </button>
+
+            <!-- RESUMO -->
+            <div
+                id="resumo-meia-lua"
+                class="resumo-cores-tapete"
+            >
+                <p>Suas cores selecionadas aparecerão aqui.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- DETALHES DO PRODUTO -->
+    <div class="detalhes-produto-tapete">
+
+        <h3>03 · DETALHES DO PRODUTO</h3>
+
+        <div class="lista-detalhes-tapete">
+
+            <p>
+                <strong>Material:</strong>
+                100% fio Barroco nº 6
+            </p>
+
+            <p>
+                <strong>Formato:</strong>
+                Meia-Lua
+            </p>
+
+            <p>
+                <strong>Comprimento:</strong>
+                Aproximadamente 93 cm
+            </p>
+
+            <p>
+                <strong>Largura:</strong>
+                Aproximadamente 50 cm
+            </p>
+
+            <p>
+                <strong>Peso:</strong>
+                Aproximadamente 399 g
+            </p>
+
+            <p>
+                <strong>Personalização:</strong>
+                Uma cor ou combinação de duas cores no Maxcolor
+            </p>
+
+            <p>
+                <strong>Produção:</strong>
+                Peça artesanal feita à mão
+            </p>
+
+        </div>
+
+        <!-- PREÇO -->
+        <div class="preco-produto-camadas">
+
+            <span>VALOR DO SEU TAPETE</span>
+
+            <strong id="preco-meia-lua">
+                A partir de R$ 110,00
+            </strong>
+
+            <small id="nome-fio-meia-lua">
+                Escolha seu tipo de fio
+            </small>
+
+        </div>
+
+        <p class="observacao-tapete">
+            As cores podem apresentar pequenas variações conforme
+            a disponibilidade dos fios. Cada peça é produzida
+            artesanalmente com carinho.
+        </p>
+
+    </div>
+
+    <!-- ADICIONAR AO CARRINHO -->
+    <div class="adicionar-produto-tapete">
+
+        <button
+            type="button"
+            id="adicionar-meia-lua"
+        >
+            ♡ ADICIONAR AO CARRINHO
+        </button>
+
+        <p id="mensagem-carrinho-meia-lua"></p>
+
+    </div>
+
+</div>
+
+<!-- FIM DO PERSONALIZADOR MEIA-LUA -->
+
+
+
+
+
+</section>
+
+
+        <!-- ASSINATURA -->
+        <div class="assinatura-monte">
+            <span>✧</span>
+            FEITO COM IMAGINAÇÃO E UM PEDACINHO DE CARINHO
+            <span>✧</span>
+        </div>
+
+    </main>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
+
+
+

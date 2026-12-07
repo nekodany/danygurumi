@@ -1,241 +1,221 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10132F">
 
-    <title>Encomendas | Danygurumi</title>
-
-    <link rel="stylesheet" href="style.css">
+    <title>Encomendas Personalizadas | Danygurumi</title>
+    <meta name="description" content="Peça sua criação personalizada na Danygurumi. Conte sua ideia e envie uma imagem de referência.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="encomendas.css">
 </head>
 
-<body>
+<body class="pagina-encomenda">
 
-<header>
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
 
-    <div class="logo">
-        Danygurumi
-    </div>
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">danygurumi<span>♡</span></a>
 
-    <nav>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html" class="ativo">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
 
-        <a href="index.html">Início</a>
-        <a href="loja.html">Loja</a>
-        <a href="encomendas.html">Encomendas</a>
-        <a href="sobre.html">Sobre</a>
+    <main class="conteudo-encomenda">
 
-    </nav>
+        <!-- BOTÃO VOLTAR -->
+        <button
+            class="voltar-encomenda"
+            type="button"
+            onclick="history.length > 1 ? history.back() : location.href='loja.html'">
+            ← VOLTAR
+        </button>
 
-</header>
+        <!-- CENÁRIO PRINCIPAL -->
+        <section class="banner-encomenda">
 
+            <div class="banner-encomenda-conteudo">
 
-<section class="encomendas">
+                <span class="detalhe-encomenda">
+                    ✦ UM UNIVERSO FEITO À MÃO ✦
+                </span>
 
-    <h1>Faça sua encomenda 💕</h1>
-
-    <p class="subtitulo-encomendas">
-        Uma peça feita especialmente para você, do jeitinho que imaginou.
-    </p>
-
-
-    <div class="como-funciona">
-
-        <h2>Como funciona?</h2>
-
-        <div class="passos">
-
-
-            <div class="passo">
-
-                <span>01</span>
-
-                <h3>Escolha sua peça</h3>
+                <h1>ENCOMENDAS</h1>
 
                 <p>
-                    Conte para nós o que você gostaria de encomendar.
+                    Sua imaginação encontra nossas mãos.
+                    Vamos criar algo especial?
                 </p>
+
+                <span class="coracao-encomenda">♡</span>
 
             </div>
 
-
-            <div class="passo">
-
-                <span>02</span>
-
-                <h3>Escolha os detalhes</h3>
-
-                <p>
-                    Escolha cores, tamanho e outros detalhes da sua peça.
-                </p>
-
+            <!-- IMAGENS FLUTUANTES -->
+            <div class="foto-encomenda foto-encomenda-1">
+                <img src="imagens/amigurumi-flor-azul.jpg" alt="Almofada de flor artesanal">
+                <span>♡</span>
             </div>
 
-
-            <div class="passo">
-
-                <span>03</span>
-
-                <h3>Combinamos tudo</h3>
-
-                <p>
-                    Conversamos sobre o pedido, valor e prazo de produção.
-                </p>
-
+            <div class="foto-encomenda foto-encomenda-2">
+                <img src="imagens/amigurumi-abelha1.jpg" alt="Amigurumi abelha">
             </div>
 
-
-            <div class="passo">
-
-                <span>04</span>
-
-                <h3>Sua peça é feita</h3>
-
-                <p>
-                    Sua encomenda será produzida à mão com muito carinho.
-                </p>
-
+            <div class="foto-encomenda foto-encomenda-3">
+                <img src="imagens/cardigan-preto-2cores.jpg" alt="Cardigan artesanal">
             </div>
 
-        </div>
+            <!-- ESTRELAS -->
+            <span class="estrela-encomenda estrela-encomenda-1">✦</span>
+            <span class="estrela-encomenda estrela-encomenda-2">✧</span>
+            <span class="estrela-encomenda estrela-encomenda-3">✦</span>
+            <span class="estrela-encomenda estrela-encomenda-4">✧</span>
 
-    </div>
+            <!-- CARTÃO LATERAL -->
+            <div class="painel-encomenda-lateral">
+                <span>WELCOME TO</span>
+                <strong>DANYGURUMI</strong>
+                <small>handmade universe</small>
+            </div>
 
+            <!-- FORMULÁRIO -->
+            <section class="formulario-encomenda">
 
-    <div class="personalizacao">
+                <div class="titulo-formulario-encomenda">
+                    <span>✧ SUA IDEIA COMEÇA AQUI ✧</span>
+                    <h2>Vamos criar juntas?</h2>
+                    <p>
+                        Conte o que você gostaria de encomendar.
+                        Cada detalhe ajuda a transformar sua ideia em uma peça única.
+                    </p>
+                </div>
 
-        <h2>O que pode ser personalizado? 🎨</h2>
+                <form id="form-encomenda">
 
-        <div class="personalizacao-container">
+                    <div class="campo-encomenda">
+                        <label for="nome-cliente">Como podemos chamar você?</label>
+                        <input
+                            type="text"
+                            id="nome-cliente"
+                            name="nome"
+                            placeholder="Seu nome"
+                            required
+                        >
+                    </div>
 
-            <div>🧸 Amigurumis</div>
+                    <div class="campo-encomenda">
+                        <label for="nome-peca">O que você gostaria de encomendar?</label>
+                        <input
+                            type="text"
+                            id="nome-peca"
+                            name="peca"
+                            placeholder="Ex.: Uma bonequinha, um bichinho, uma manta..."
+                            required
+                        >
+                    </div>
 
-            <div>🌸 Buquês</div>
+                    <div class="campo-encomenda">
+                        <label for="descricao-peca">Conte como você imagina sua peça</label>
+                        <textarea
+                            id="descricao-peca"
+                            name="descricao"
+                            rows="5"
+                            placeholder="Descreva as cores, o tamanho, os detalhes e tudo o que gostaria..."
+                            required
+                        ></textarea>
+                    </div>
 
-            <div>👜 Bolsas</div>
+                    <div class="campo-encomenda">
+                        <label for="imagem-referencia">Imagem de inspiração</label>
 
-            <div>🧣 Toucas e Balaclavas</div>
+                        <div class="upload-encomenda">
+                            <input
+                                type="file"
+                                id="imagem-referencia"
+                                name="imagem"
+                                accept="image/*"
+                            >
 
-            <div>🛏️ Mantas</div>
+                            <label for="imagem-referencia" class="botao-escolher-imagem">
+                                <span>✧</span>
+                                ESCOLHER IMAGEM
+                            </label>
 
-            <div>🛋️ Almofadas</div>
+                            <p id="nome-imagem-encomenda">
+                                Você pode enviar uma foto de referência da peça desejada.
+                            </p>
 
-        </div>
+                            <div id="previa-imagem-encomenda" hidden>
+                                <img id="imagem-encomenda-preview" src="" alt="Prévia da imagem selecionada">
+                                <button type="button" id="remover-imagem-encomenda">
+                                    Remover imagem
+                                </button>
+                            </div>
+                        </div>
+                    </div>
 
-    </div>
+                    <p class="aviso-instagram-encomenda">
+                        ✦ Ao continuar, sua mensagem será preparada para o Instagram.
+                        Você poderá anexar sua imagem diretamente na conversa.
+                    </p>
 
+                    <button type="submit" class="botao-enviar-encomenda">
+                        ✨ ENVIAR MINHA ENCOMENDA
+                    </button>
 
-    <div class="formulario-encomenda">
+                    <p id="mensagem-encomenda" class="mensagem-encomenda" role="status"></p>
 
-        <h2>Conte o que você deseja 💗</h2>
+                </form>
 
-        <p>
-            Preencha as informações abaixo para solicitar um orçamento.
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+
+        <a class="logo" href="index.html">danygurumi<span>♡</span></a>
+
+        <p>Feito à mão com amor, fio por fio.</p>
+
+        <a
+            class="botao-instagram"
+            href="https://www.instagram.com/danygurumi.atelie?fqnt=bzBlY2RpOGxkd2hk"
+            target="_blank"
+            rel="noopener noreferrer">
+            ♡ Conheça nosso Instagram
+        </a>
+
+        <p class="direitos">
+            © 2026 Danygurumi. Feito à mão com carinho.
         </p>
 
+    </footer>
 
-        <form>
-
-            <label for="nome-encomenda">
-                Seu nome
-            </label>
-
-            <input
-                type="text"
-                id="nome-encomenda"
-                placeholder="Digite seu nome"
-            >
-
-
-            <label for="tipo-encomenda">
-                O que você gostaria de encomendar?
-            </label>
-
-            <input
-                type="text"
-                id="tipo-encomenda"
-                placeholder="Ex.: Amigurumi, manta, bolsa..."
-            >
-
-
-            <label for="cores-encomenda">
-                Cores desejadas
-            </label>
-
-            <input
-                type="text"
-                id="cores-encomenda"
-                placeholder="Ex.: Rosa, branco e lilás"
-            >
-
-
-            <label for="tamanho-encomenda">
-                Tamanho ou quantidade
-            </label>
-
-            <input
-                type="text"
-                id="tamanho-encomenda"
-                placeholder="Ex.: 30 cm ou 2 unidades"
-            >
-
-
-            <label for="detalhes-encomenda">
-                Conte mais sobre sua ideia
-            </label>
-
-            <textarea
-                id="detalhes-encomenda"
-                placeholder="Descreva como você gostaria que sua peça fosse..."
-            ></textarea>
-
-
-            <button type="button" id="enviar-encomenda">
-
-    Solicitar orçamento 💕
-
-</button>
-
-        </form>
-
-    </div>
-
-
-    <div class="aviso-encomenda">
-
-        <h3>💗 Sobre as encomendas</h3>
-
-        <p>
-            Cada peça é feita à mão e pode apresentar pequenas diferenças,
-            tornando cada encomenda única e especial.
-        </p>
-
-        <p>
-            O prazo de produção varia de acordo com a peça e a quantidade
-            de pedidos em produção.
-        </p>
-
-    </div>
-
-</section>
-
-
-<footer>
-
-    <p>© 2026 Danygurumi — Feito à mão com amor 💗</p>
-
-</footer>
-
-<script src="encomendas.js"></script>
+    <script src="script.js"></script>
+    <script src="encomendas.js"></script>
 
 </body>
-
 </html>

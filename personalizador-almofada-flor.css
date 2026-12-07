@@ -1,0 +1,418 @@
+
+/* =========================================
+   PERSONALIZADOR ALMOFADA FLOR - DANYGURUMI
+========================================= */
+
+/* FUNDO DA PÁGINA */
+
+body:has(.personalizador-almofada) {
+    background: #191D42 !important;
+    margin: 0;
+}
+
+.personalizador-almofada {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 45px 5% 70px;
+    color: #F5F1FF;
+    background: #191D42;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar-almofada {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px;
+    border: 1px solid rgba(197, 169, 255, 0.45);
+    border-radius: 25px;
+    background: rgba(69, 79, 173, 0.35);
+    color: #F5F1FF;
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.voltar-almofada:hover {
+    background: rgba(146, 121, 232, 0.45);
+    border-color: #C5A9FF;
+    transform: translateY(-2px);
+}
+
+/* TÍTULO */
+
+.personalizador-almofada .titulo-personalizador {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto 45px;
+    text-align: center;
+}
+
+.personalizador-almofada .titulo-personalizador span {
+    color: #C5A9FF;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.personalizador-almofada .titulo-personalizador h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(36px, 5vw, 58px);
+    margin: 12px 0;
+    color: #F5F1FF;
+}
+
+.personalizador-almofada .titulo-personalizador p {
+    color: #D0CBE8;
+    line-height: 1.7;
+}
+
+/* FOTO REAL PENDURADA */
+
+.foto-real-almofada {
+    position: absolute;
+    top: 150px;
+    right: 5%;
+    z-index: 5;
+    transform: rotate(5deg);
+}
+
+.foto-pendurada-almofada {
+    width: 165px;
+    padding: 10px;
+    text-align: center;
+    background: #F5F1FF;
+    color: #454FAD;
+    border: 1px solid #C5A9FF;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.foto-pendurada-almofada::before {
+    content: "♡";
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    color: #F2B6DE;
+    font-size: 22px;
+    transform: translateX(-50%);
+}
+
+.foto-pendurada-almofada::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 28px;
+    background: #C5A9FF;
+    top: -28px;
+    left: 50%;
+}
+
+.foto-pendurada-almofada > span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.foto-pendurada-almofada img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 1px dashed #9279E8;
+}
+
+/* EDITOR */
+
+.editor-almofada-flor {
+    max-width: 1250px;
+    margin: 65px auto 40px;
+    display: grid;
+    grid-template-columns: minmax(320px, 1.1fr) minmax(300px, 0.9fr);
+    align-items: center;
+    gap: 35px;
+}
+
+/* PALCO DA PRÉVIA */
+
+.palco-almofada {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+    box-sizing: border-box;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px dotted rgba(197, 169, 255, 0.55);
+    border-radius: 35px;
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(146, 121, 232, 0.22),
+            rgba(25, 29, 66, 0.35) 68%
+        );
+    box-shadow:
+        0 0 35px rgba(69, 79, 173, 0.2),
+        inset 0 0 35px rgba(146, 121, 232, 0.08);
+}
+
+.titulo-sua-criacao {
+    color: #C5A9FF;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.palco-almofada svg {
+    display: block;
+    width: 100%;
+    max-width: 390px;
+    overflow: visible;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.25));
+}
+
+.estrela-almofada {
+    position: absolute;
+    color: #C5A9FF;
+    font-size: 25px;
+}
+
+.estrela-almofada-1 {
+    top: 18%;
+    left: 13%;
+}
+
+.estrela-almofada-2 {
+    top: 35%;
+    right: 10%;
+    color: #F2B6DE;
+}
+
+.estrela-almofada-3 {
+    bottom: 20%;
+    left: 10%;
+}
+
+.legenda-almofada {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.legenda-almofada p {
+    color: #D0CBE8;
+    font-size: 13px;
+}
+
+/* CONTROLES */
+
+.controles-almofada {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+.controles-almofada > h2 {
+    color: #C5A9FF;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 0 0 5px;
+}
+
+/* CARTÕES DAS PALETAS */
+
+.controle-almofada {
+    padding: 22px;
+    border: 1px solid rgba(197, 169, 255, 0.25);
+    border-radius: 18px;
+    background: #393D61;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.controle-almofada > span {
+    display: block;
+    color: #C5A9FF;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.controle-almofada > p {
+    color: #E0DDF1;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* PALETAS */
+
+.paleta-almofada {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+.amostra-cor-almofada {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    padding: 0;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.amostra-cor-almofada:hover {
+    transform: scale(1.15);
+}
+
+.amostra-cor-almofada.selecionado {
+    outline: 3px solid #F2B6DE;
+    outline-offset: 3px;
+    transform: scale(1.08);
+}
+
+/* RESUMO */
+
+.resumo-almofada {
+    padding: 22px;
+    border: 1px solid rgba(141, 231, 241, 0.3);
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(69, 79, 173, 0.4),
+        rgba(146, 121, 232, 0.2)
+    );
+}
+
+.resumo-almofada strong {
+    display: block;
+    color: #8DE7F1;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.resumo-almofada p {
+    color: #E0DDF1;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+/* BOTÃO ADICIONAR AO CARRINHO */
+
+#confirmar-personalizacao-flor {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #C5A9FF;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #454FAD, #9279E8);
+    color: #FFFFFF;
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 18px rgba(69, 79, 173, 0.3);
+}
+
+#confirmar-personalizacao-flor:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(197, 169, 255, 0.4);
+}
+
+#confirmar-personalizacao-flor:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+/* MENSAGENS */
+
+#mensagem-personalizacao-flor {
+    color: #E4C9FF;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.aviso-personalizador {
+    color: #D0CBE8;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    .foto-real-almofada {
+        position: relative;
+        top: auto;
+        right: auto;
+        display: flex;
+        justify-content: center;
+        margin: 35px auto;
+    }
+
+    .editor-almofada-flor {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .palco-almofada {
+        min-height: 390px;
+    }
+
+    .palco-almofada svg {
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .personalizador-almofada {
+        padding: 30px 15px 50px;
+    }
+
+    .foto-pendurada-almofada {
+        width: 145px;
+    }
+
+    .palco-almofada {
+        min-height: 340px;
+        padding: 18px;
+    }
+
+    .controle-almofada {
+        padding: 17px;
+    }
+
+    .paleta-almofada {
+        gap: 11px;
+    }
+
+    .amostra-cor-almofada {
+        width: 29px;
+        height: 29px;
+        min-width: 29px;
+    }
+}
+
+
+
+

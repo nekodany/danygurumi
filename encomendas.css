@@ -1,0 +1,762 @@
+
+/* =========================================
+   DANYGURUMI — PÁGINA DE ENCOMENDAS
+========================================= */
+
+.pagina-encomenda {
+    background: #10132F;
+    color: #F5F1FF;
+    margin: 0;
+}
+
+/* ÁREA PRINCIPAL */
+
+.conteudo-encomenda {
+    padding: 10px;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar-encomenda {
+    position: absolute;
+    z-index: 10;
+    top: 25px;
+    left: 32px;
+
+    padding: 11px 22px;
+
+    background: rgba(16, 19, 47, 0.8);
+    color: #E9DFFF;
+
+    border: 1px solid #9279C9;
+    border-radius: 5px;
+
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.voltar-encomenda:hover {
+    background: #9279C9;
+    color: #10132F;
+}
+
+/* CENÁRIO */
+
+.banner-encomenda {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: 1250px;
+
+    overflow: hidden;
+
+    border: 1px solid #8065B5;
+    border-radius: 27px;
+
+    background:
+        radial-gradient(circle at 50% 38%, rgba(100, 75, 160, 0.16), transparent 42%),
+        radial-gradient(circle at 15% 80%, rgba(90, 65, 150, 0.12), transparent 35%),
+        linear-gradient(145deg, #17162D, #10132F 65%, #17142C);
+
+    box-shadow:
+        inset 0 0 35px rgba(146, 121, 232, 0.08),
+        0 0 20px rgba(146, 121, 232, 0.08);
+}
+
+.banner-encomenda::before {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    z-index: -1;
+
+    border: 1px solid rgba(146, 121, 232, 0.35);
+    border-radius: 19px;
+
+    pointer-events: none;
+}
+
+.banner-encomenda::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image:
+        radial-gradient(1px 1px at 10% 12%, #C5A9FF 95%, transparent),
+        radial-gradient(1px 1px at 23% 31%, #FFFFFF 95%, transparent),
+        radial-gradient(1px 1px at 76% 17%, #C5A9FF 95%, transparent),
+        radial-gradient(1px 1px at 89% 49%, #FFFFFF 95%, transparent),
+        radial-gradient(1px 1px at 42% 66%, #C5A9FF 95%, transparent),
+        radial-gradient(1px 1px at 65% 88%, #FFFFFF 95%, transparent);
+
+    background-size: 190px 170px;
+    opacity: 0.5;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.banner-encomenda-conteudo {
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+    padding: 48px 20px 20px;
+}
+
+.detalhe-encomenda {
+    display: block;
+
+    color: #BCA4E8;
+    font-family: 'Nunito', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 6px;
+}
+
+.banner-encomenda-conteudo h1 {
+    margin: 12px 0 4px;
+
+    color: #F5EDFF;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 76px);
+    font-weight: 500;
+    letter-spacing: 10px;
+
+    text-shadow: 0 0 22px rgba(197, 169, 255, 0.2);
+}
+
+.banner-encomenda-conteudo p {
+    color: #BFB4D0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-style: italic;
+    letter-spacing: 1.5px;
+}
+
+.coracao-encomenda {
+    display: block;
+    margin-top: 8px;
+    color: #C5A9FF;
+    font-size: 23px;
+}
+
+/* FOTOS FLUTUANTES */
+
+.foto-encomenda {
+    position: absolute;
+    z-index: 2;
+
+    width: 135px;
+    height: 145px;
+
+    padding: 7px;
+
+    background: #17162D;
+    border: 1px solid #9279C9;
+    border-radius: 10px;
+
+    box-shadow: 0 0 18px rgba(146, 121, 232, 0.25);
+
+    transition: transform 0.3s ease;
+}
+
+.foto-encomenda:hover {
+    transform: rotate(0deg) scale(1.06);
+}
+
+.foto-encomenda img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.foto-encomenda-1 {
+    top: 190px;
+    left: 7%;
+    transform: rotate(-5deg);
+}
+
+.foto-encomenda-1 span {
+    position: absolute;
+    top: -13px;
+    right: -8px;
+    color: #D8B8FF;
+    font-size: 23px;
+}
+
+.foto-encomenda-2 {
+    top: 185px;
+    right: 8%;
+    transform: rotate(5deg);
+}
+
+.foto-encomenda-3 {
+    top: 490px;
+    right: 9%;
+    width: 120px;
+    height: 125px;
+    transform: rotate(-3deg);
+}
+
+/* ESTRELAS */
+
+.estrela-encomenda {
+    position: absolute;
+    z-index: 1;
+
+    color: #C5A9FF;
+    text-shadow: 0 0 12px #9279E8;
+
+    animation: brilho-encomenda 3s ease-in-out infinite;
+}
+
+.estrela-encomenda-1 {
+    top: 210px;
+    left: 28%;
+    font-size: 25px;
+}
+
+.estrela-encomenda-2 {
+    top: 180px;
+    right: 28%;
+    font-size: 32px;
+    animation-delay: 0.8s;
+}
+
+.estrela-encomenda-3 {
+    top: 560px;
+    left: 12%;
+    font-size: 19px;
+    animation-delay: 1.2s;
+}
+
+.estrela-encomenda-4 {
+    top: 650px;
+    right: 24%;
+    font-size: 24px;
+    animation-delay: 1.7s;
+}
+
+@keyframes brilho-encomenda {
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* CARTÃO LATERAL */
+
+.painel-encomenda-lateral {
+    position: absolute;
+    z-index: 3;
+
+    top: 350px;
+    right: 3%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    padding: 19px;
+
+    background: rgba(9, 10, 27, 0.92);
+    border: 1px solid #9279C9;
+    border-radius: 10px;
+
+    box-shadow: 0 0 20px rgba(146, 121, 232, 0.12);
+}
+
+.painel-encomenda-lateral span {
+    color: #BCA4E8;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.painel-encomenda-lateral strong {
+    color: #E9DFFF;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+.painel-encomenda-lateral small {
+    color: #BFB4D0;
+    font-size: 10px;
+}
+
+/* FORMULÁRIO */
+
+.formulario-encomenda {
+    position: relative;
+    z-index: 4;
+
+    width: min(620px, calc(100% - 36px));
+    margin: 40px auto 60px;
+    padding: 40px;
+
+    background:
+        radial-gradient(circle at 50% 0%, rgba(146, 121, 232, 0.12), transparent 55%),
+        rgba(16, 19, 47, 0.95);
+
+    border: 1px solid #8065B5;
+    border-radius: 150px 150px 18px 18px;
+
+    box-shadow:
+        0 0 35px rgba(146, 121, 232, 0.12),
+        inset 0 0 25px rgba(146, 121, 232, 0.06);
+}
+
+.titulo-formulario-encomenda {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo-formulario-encomenda > span {
+    color: #BCA4E8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.titulo-formulario-encomenda h2 {
+    margin: 12px 0;
+
+    color: #E9DFFF;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 500;
+}
+
+.titulo-formulario-encomenda p {
+    color: #C5B9D8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CAMPOS */
+
+.campo-encomenda {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    margin-bottom: 23px;
+}
+
+.campo-encomenda label {
+    color: #E4D8F7;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.campo-encomenda input[type="text"],
+.campo-encomenda textarea {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+
+    color: #F5F1FF;
+    background: #1C1C38;
+
+    border: 1px solid #514675;
+    border-radius: 9px;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.campo-encomenda input:focus,
+.campo-encomenda textarea:focus {
+    border-color: #B99AEF;
+    box-shadow: 0 0 12px rgba(185, 154, 239, 0.15);
+}
+
+.campo-encomenda input::placeholder,
+.campo-encomenda textarea::placeholder {
+    color: #9287A9;
+}
+
+.campo-encomenda textarea {
+    resize: vertical;
+    min-height: 125px;
+}
+
+/* ENVIO DE IMAGEM */
+
+.upload-encomenda {
+    padding: 20px;
+
+    text-align: center;
+
+    background: rgba(28, 28, 56, 0.8);
+    border: 1px dashed #9279C9;
+    border-radius: 12px;
+}
+
+.upload-encomenda input[type="file"] {
+    display: none;
+}
+
+.botao-escolher-imagem {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 12px 22px;
+
+    color: #F5F1FF;
+    background: #55427F;
+
+    border: 1px solid #A88CE0;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-escolher-imagem:hover {
+    background: #8065B5;
+    transform: translateY(-2px);
+}
+
+.upload-encomenda > p {
+    color: #BFB4D0;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+#previa-imagem-encomenda {
+    margin-top: 18px;
+}
+
+#previa-imagem-encomenda img {
+    display: block;
+
+    width: 100%;
+    max-height: 260px;
+
+    object-fit: contain;
+
+    margin: 0 auto 12px;
+
+    border: 1px solid #8065B5;
+    border-radius: 9px;
+}
+
+#remover-imagem-encomenda {
+    padding: 8px 15px;
+
+    color: #E8D9FF;
+    background: transparent;
+
+    border: 1px solid #8065B5;
+    border-radius: 20px;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+/* AVISO */
+
+.aviso-instagram-encomenda {
+    margin: 25px 0;
+
+    color: #BFB4D0;
+    font-size: 11px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* BOTÃO ENVIAR */
+
+.botao-enviar-encomenda {
+    display: block;
+    width: 100%;
+
+    padding: 16px 20px;
+
+    color: #17132B;
+    background: linear-gradient(135deg, #D6C2FF, #9279C9);
+
+    border: 1px solid #DCCAFF;
+    border-radius: 30px;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(146, 121, 232, 0.2);
+    transition: 0.3s;
+}
+
+.botao-enviar-encomenda:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(146, 121, 232, 0.35);
+}
+
+.botao-enviar-encomenda:active {
+    transform: scale(0.98);
+}
+
+.mensagem-encomenda {
+    color: #DCCAFF;
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .foto-encomenda-1 {
+        left: 3%;
+    }
+
+    .foto-encomenda-2 {
+        right: 3%;
+    }
+
+    .foto-encomenda-3,
+    .painel-encomenda-lateral {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .conteudo-encomenda {
+        padding: 5px;
+    }
+
+    .banner-encomenda {
+        min-height: auto;
+        padding-bottom: 35px;
+        border-radius: 17px;
+    }
+
+    .banner-encomenda::before {
+        inset: 8px;
+    }
+
+    .voltar-encomenda {
+        position: relative;
+        top: auto;
+        left: auto;
+        margin: 15px 0 10px 12px;
+    }
+
+    .banner-encomenda-conteudo {
+        padding: 35px 15px 10px;
+    }
+
+    .detalhe-encomenda {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .banner-encomenda-conteudo h1 {
+        font-size: 42px;
+        letter-spacing: 5px;
+    }
+
+    .banner-encomenda-conteudo p {
+        font-size: 13px;
+    }
+
+    .foto-encomenda {
+        width: 82px;
+        height: 90px;
+        padding: 5px;
+    }
+
+    .foto-encomenda-1 {
+        top: 185px;
+        left: 5%;
+    }
+
+    .foto-encomenda-2 {
+        top: 185px;
+        right: 5%;
+    }
+
+    .estrela-encomenda-1 {
+        top: 200px;
+        left: 35%;
+    }
+
+    .estrela-encomenda-2 {
+        top: 250px;
+        right: 30%;
+    }
+
+    .estrela-encomenda-3,
+    .estrela-encomenda-4 {
+        display: none;
+    }
+
+    .formulario-encomenda {
+        width: calc(100% - 28px);
+        box-sizing: border-box;
+
+        margin-top: 115px;
+        padding: 35px 20px;
+
+        border-radius: 75px 75px 15px 15px;
+    }
+
+    .titulo-formulario-encomenda h2 {
+        font-size: 28px;
+    }
+
+    .titulo-formulario-encomenda p {
+        font-size: 12px;
+    }
+
+    .botao-enviar-encomenda {
+        font-size: 11px;
+    }
+}
+
+
+
+/* =========================================
+    CORREÇÃO DO CABEÇALHO — ENCOMENDAS
+========================================= */
+
+/* Fundo escuro do cabeçalho */
+body.pagina-encomenda .topo {
+    background: #10132F !important;
+    color: #F5F1FF !important;
+    border-bottom: 1px solid rgba(197, 169, 255, 0.25);
+    position: relative;
+    z-index: 20;
+}
+
+/* Nome da Danygurumi */
+body.pagina-encomenda .topo .logo {
+    color: #F5F1FF !important;
+}
+
+body.pagina-encomenda .topo .logo span {
+    color: #C5A9FF !important;
+}
+
+/* Links do menu */
+body.pagina-encomenda .topo nav a {
+    color: #E9DFFF !important;
+    transition: color 0.3s ease;
+}
+
+body.pagina-encomenda .topo nav a:hover,
+body.pagina-encomenda .topo nav a.ativo {
+    color: #C5A9FF !important;
+}
+
+/* =========================================
+   BOTÃO VOLTAR — POSIÇÃO CORRETA
+========================================= */
+
+body.pagina-encomenda .voltar-encomenda {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 20px 0 20px 32px;
+
+    z-index: 2;
+}
+
+/* Ajuste do início do cenário */
+body.pagina-encomenda .conteudo-encomenda {
+    padding-top: 1px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+
+    body.pagina-encomenda .voltar-encomenda {
+        margin: 15px 0 15px 12px;
+    }
+}
+
+
+
+/* =========================================
+   RODAPÉ — PÁGINA DE ENCOMENDAS
+========================================= */
+
+body.pagina-encomenda .rodape-inicial {
+    background: #10132F !important;
+    color: #F5F1FF !important;
+
+    border-top: 1px solid rgba(197, 169, 255, 0.3);
+
+    padding: 45px 20px 25px;
+    text-align: center;
+}
+
+/* Logo */
+body.pagina-encomenda .rodape-inicial .logo {
+    color: #F5F1FF !important;
+}
+
+body.pagina-encomenda .rodape-inicial .logo span {
+    color: #C5A9FF !important;
+}
+
+/* Texto do rodapé */
+body.pagina-encomenda .rodape-inicial p {
+    color: #C9C0DF !important;
+}
+
+/* Botão Instagram */
+body.pagina-encomenda .rodape-inicial .botao-instagram {
+    color: #F5F1FF !important;
+    background: rgba(197, 169, 255, 0.10);
+    border: 1px solid #9279E8;
+    transition: 0.3s ease;
+}
+
+body.pagina-encomenda .rodape-inicial .botao-instagram:hover {
+    background: #9279E8;
+    color: #FFFFFF !important;
+}
+
+/* Direitos autorais */
+body.pagina-encomenda .rodape-inicial .direitos {
+    color: #A99BCB !important;
+    border-top: 1px solid rgba(197, 169, 255, 0.15);
+    padding-top: 18px;
+    margin-top: 25px;
+}

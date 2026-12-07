@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personalize sua Almofada Flor | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="personalizador-almofada-flor.css">
+
+    <script src="script.js" defer></script>
+    <script src="personalizador-almofada-flor.js" defer></script>
+</head>
+
+<body>
+
+    <main class="personalizador-almofada" id="personalizador-almofada-flor">
+
+        <!-- VOLTAR AO PRODUTO -->
+        <a href="almofada-flor.html" class="voltar-almofada">
+            ← Voltar à almofada
+        </a>
+
+        <!-- TÍTULO -->
+        <div class="titulo-personalizador">
+            <span>✧ DANYGURUMI CREATIVE STUDIO ✧</span>
+
+            <h1>Almofada Amigurumi de Flor</h1>
+
+            <p>
+                Escolha as cores do miolo e das pétalas
+                e crie uma flor única, feita especialmente para você.
+            </p>
+        </div>
+
+        <!-- FOTO REAL DO PRODUTO -->
+        <div class="foto-real-almofada">
+            <div class="foto-pendurada-almofada">
+                <span>✧ NOSSA ALMOFADA ✧</span>
+
+                <img
+                    src="imagens/amigurumi-flor-chiclete.jpg"
+                    alt="Almofada Amigurumi de Flor rosa com miolo claro"
+                >
+            </div>
+        </div>
+
+        <!-- EDITOR DA ALMOFADA -->
+        <div class="editor-almofada-flor">
+
+            <!-- PRÉVIA DA CRIAÇÃO -->
+            <div class="palco-almofada">
+
+                <span class="estrela-almofada estrela-almofada-1">✧</span>
+                <span class="estrela-almofada estrela-almofada-2">✦</span>
+                <span class="estrela-almofada estrela-almofada-3">✧</span>
+
+                <div class="titulo-sua-criacao">
+                    ✧ SUA CRIAÇÃO ✧
+                </div>
+
+                <svg
+                    id="svg-almofada-flor"
+                    viewBox="0 0 400 400"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Prévia personalizável da almofada de flor"
+                >
+
+                    <defs>
+                        <radialGradient id="sombra-almofada">
+                            <stop offset="0%" stop-color="#000000" stop-opacity="0.35"/>
+                            <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                        </radialGradient>
+
+                        <filter id="sombra-flor">
+                            <feGaussianBlur stdDeviation="5"/>
+                        </filter>
+                    </defs>
+
+                    <!-- SOMBRA -->
+                    <ellipse
+                        cx="200"
+                        cy="350"
+                        rx="145"
+                        ry="20"
+                        fill="url(#sombra-almofada)"
+                        filter="url(#sombra-flor)"
+                    />
+
+                    <!-- PÉTALAS -->
+                    <g id="petalas-almofada-flor">
+
+                        <ellipse id="petala-flor-1"
+                            cx="200" cy="105" rx="65" ry="78"
+                            fill="#E77EAA"/>
+
+                        <ellipse id="petala-flor-2"
+                            cx="285" cy="165" rx="65" ry="78"
+                            fill="#E77EAA"
+                            transform="rotate(55 285 165)"/>
+
+                        <ellipse id="petala-flor-3"
+                            cx="252" cy="265" rx="65" ry="78"
+                            fill="#E77EAA"
+                            transform="rotate(120 252 265)"/>
+
+                        <ellipse id="petala-flor-4"
+                            cx="148" cy="265" rx="65" ry="78"
+                            fill="#E77EAA"
+                            transform="rotate(-120 148 265)"/>
+
+                        <ellipse id="petala-flor-5"
+                            cx="115" cy="165" rx="65" ry="78"
+                            fill="#E77EAA"
+                            transform="rotate(-55 115 165)"/>
+
+                    </g>
+
+                    <!-- MIOLO -->
+                    <circle
+                        id="miolo-almofada-flor"
+                        cx="200"
+                        cy="195"
+                        r="62"
+                        fill="#F0E1C6"
+                    />
+
+                </svg>
+
+                <div class="legenda-almofada">
+                    <p>Prévia ilustrativa da sua escolha de cores.</p>
+                </div>
+
+            </div>
+
+            <!-- CONTROLES -->
+            <div class="controles-almofada">
+
+                <h2>✧ PERSONALIZE AS CORES ✧</h2>
+
+                <!-- PALETA DO MIOLO -->
+                <div class="controle-almofada">
+
+                    <span>01 · COR DO MIOLO</span>
+
+                    <p>
+                        Escolha a cor para o centro da sua flor.
+                    </p>
+
+                    <div
+                        id="cores-miolo-flor"
+                        class="paleta-almofada"
+                    >
+                        <!-- Cores geradas pelo JavaScript -->
+                    </div>
+
+                </div>
+
+                <!-- PALETA DAS PÉTALAS -->
+                <div class="controle-almofada">
+
+                    <span>02 · COR DAS PÉTALAS</span>
+
+                    <p>
+                        Escolha a cor para as cinco pétalas.
+                    </p>
+
+                    <div
+                        id="cores-petalas-flor"
+                        class="paleta-almofada"
+                    >
+                        <!-- Cores geradas pelo JavaScript -->
+                    </div>
+
+                </div>
+
+                <!-- RESUMO -->
+                <div class="resumo-almofada" id="resumo-almofada-flor">
+
+                    <strong>Suas cores escolhidas:</strong>
+
+                    <p>
+                        Miolo: <span id="resumo-cor-miolo">Off White</span>
+                    </p>
+
+                    <p>
+                        Pétalas: <span id="resumo-cor-petalas">Chiclete</span>
+                    </p>
+
+                </div>
+
+                <!-- CONFIRMAR -->
+                <button
+                    type="button"
+                    id="confirmar-personalizacao-flor"
+                >
+                    ✧ ADICIONAR AO CARRINHO ✧
+                </button>
+
+                <p class="aviso-personalizador">
+    ♡ Escolha suas cores e adicione sua almofada personalizada ao carrinho.
+</p>
+
+                <p class="aviso-personalizador">
+                    ♡ Depois de confirmar, você poderá voltar à página
+                    da almofada e finalizar sua compra.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CARRINHO FLUTUANTE -->
+<a href="carrinho.html" class="botao-carrinho-flutuante">
+
+    <span class="icone-carrinho">🛍️</span>
+
+    <span class="quantidade-carrinho" id="quantidade-carrinho">
+        0 itens
+    </span>
+
+    <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">
+        R$ 0,00
+    </span>
+
+</a>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amigurumi Baleia | Danygurumi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produto.css">
+
+    <script src="script.js" defer></script>
+    <script src="amigurumi-baleia.js" defer></script>
+</head>
+
+<body class="pagina-produto">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">Danygurumi</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-produto">
+
+        <a href="loja.html" class="voltar-produtos">
+            ← Voltar para a loja
+        </a>
+
+        <!-- PRODUTO: GALERIA + INFORMAÇÕES -->
+        <section class="produto-individual">
+
+            <!-- GALERIA -->
+            <div class="galeria-produto">
+
+                <div class="foto-principal">
+                    <img
+                        id="fotoPrincipal"
+                        src="imagens/amigurumi-baleia-azul-escuro.jpg"
+                        alt="Amigurumi Baleia Azul-Escuro"
+                    >
+                </div>
+
+                <div class="miniaturas-produto">
+
+                    <button type="button" class="miniatura ativa"
+                        onclick="trocarFotoProduto('imagens/amigurumi-baleia-azul-escuro.jpg', this)">
+                        <img src="imagens/amigurumi-baleia-azul-escuro.jpg" alt="Baleia azul-escuro">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/amigurumi-baleia-rosa.jpg', this)">
+                        <img src="imagens/amigurumi-baleia-rosa.jpg" alt="Baleia rosa">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/amigurumi-baleia-verde.jpg', this)">
+                        <img src="imagens/amigurumi-baleia-verde.jpg" alt="Baleia verde">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        onclick="trocarFotoProduto('imagens/amigurumi-baleia-amarelo.jpg', this)">
+                        <img src="imagens/amigurumi-baleia-amarelo.jpg" alt="Baleia amarela">
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="informacoes-produto">
+
+                <span class="categoria-produto">
+                    AMIGURUMI • PELÚCIAS
+                </span>
+
+                <h1>Amigurumi Baleia</h1>
+
+                <p class="descricao-produto">
+                    Uma baleinha superfofa, feita à mão em crochê,
+                    com formato delicado e muito carinho em cada ponto.
+                    Perfeita para decorar, colecionar ou presentear alguém especial!
+                </p>
+
+                <p class="preco-individual" id="precoProduto">
+                    R$ 145,00
+                </p>
+
+                <div class="detalhes-produto-lista">
+                    <p><strong>Material:</strong> Fio Amigurumi Chenille (Tex 909)</p>
+                    <p><strong>Comprimento:</strong> aproximadamente 25 a 30 cm, contando a cauda</p>
+                    <p><strong>Altura:</strong> aproximadamente 18 a 22 cm</p>
+                    <p><strong>Produção:</strong> artesanal, feito à mão</p>
+                </div>
+
+                <!-- ESCOLHA DA BALEIA -->
+                <div class="opcao-produto">
+                    <strong>Escolha sua baleinha</strong>
+
+                    <div class="opcoes-buque">
+
+                        <label>
+                            <input type="radio" name="modeloBaleia" value="azul-escuro" checked>
+                            Azul-Escuro
+                        </label>
+
+                        <label>
+                            <input type="radio" name="modeloBaleia" value="rosa">
+                            Rosa
+                        </label>
+
+                        <label>
+                            <input type="radio" name="modeloBaleia" value="verde">
+                            Verde
+                        </label>
+
+                        <label>
+                            <input type="radio" name="modeloBaleia" value="amarelo">
+                            Amarelo
+                        </label>
+
+                    </div>
+                </div>
+
+                <p class="aviso-artesanal">
+                    ✨ Produto artesanal, feito com carinho especialmente para você!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- OPÇÕES DE PRESENTE -->
+        <section class="opcao-produto opcoes-presente">
+
+            <strong>🎁 Deseja que seu pedido seja para presente?</strong>
+
+            <div class="escolha-presente">
+
+                <label>
+                    <input type="radio" name="presente" value="nao" checked>
+                    Não, é para mim
+                </label>
+
+                <label>
+                    <input type="radio" name="presente" value="sim">
+                    Sim, é para presente (+ R$ 5,00)
+                </label>
+
+            </div>
+
+            <div id="detalhesPresente" hidden>
+
+                <p><strong>🎀 A embalagem será para:</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menino">
+                        Menino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="destinatario" value="Menina">
+                        Menina
+                    </label>
+
+                </div>
+
+                <p><strong>💌 Deseja incluir uma cartinha?</strong></p>
+
+                <div class="escolha-presente">
+
+                    <label>
+                        <input type="radio" name="cartinha" value="nao" checked>
+                        Não
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cartinha" value="sim">
+                        Sim
+                    </label>
+
+                </div>
+
+                <div id="campoCartinha" hidden>
+                    <textarea
+                        id="mensagemCartinha"
+                        placeholder="Escreva aqui a mensagem que deseja colocar na cartinha..."
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ADICIONAR AO CARRINHO -->
+        <button
+            type="button"
+            id="adicionar-produto"
+            class="botao-adicionar-produto"
+        >
+            Adicionar ao carrinho ♡
+        </button>
+
+        <p id="mensagem-carrinho-produto"></p>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+        <p>© Danygurumi Creative Studio</p>
+        <p>Amigurumis que fazem sorrir ♡</p>
+    </footer>
+
+</body>
+</html>
